@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-11-29-career-renewal-needs-public-investment",
+    "date": "2026-11-29",
+    "title": "Career Renewal Needs Public Investment",
+    "pattern": "Moniepoint CEO Tosin Eniolorunda warns that AI could displace white-collar workers just as Malaysian experts propose an AI wealth fund for skills training. A young-professionals mentorship program, a reflection on creative expression, and a case for AI-informed career education point to the same choice: people need institutions that fund reflection, learning and new forms of contribution instead of treating transition as an individual problem to solve alone.",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://cdn.nairametrics.com/wp-content/uploads/2026/11/Tosin-Eniolorunda-e1690821142107.webp"
+  },
+  {
     "slug": "2026-11-28-ai-changes-the-terms-of-work",
     "date": "2026-11-28",
     "title": "AI Changes The Terms Of Work",
@@ -2078,6 +2091,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-11-29-career-renewal-needs-public-investment": {
+    "slug": "2026-11-29-career-renewal-needs-public-investment",
+    "date": "2026-11-29",
+    "title": "Career Renewal Needs Public Investment",
+    "pattern": "Moniepoint CEO Tosin Eniolorunda warns that AI could displace white-collar workers just as Malaysian experts propose an AI wealth fund for skills training. A young-professionals mentorship program, a reflection on creative expression, and a case for AI-informed career education point to the same choice: people need institutions that fund reflection, learning and new forms of contribution instead of treating transition as an individual problem to solve alone.",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://cdn.nairametrics.com/wp-content/uploads/2026/11/Tosin-Eniolorunda-e1690821142107.webp",
+    "stories": [
+      {
+        "title": "Moniepoint CEO Warns of White-Collar AI Displacement",
+        "url": "https://nairametrics.com/2026/11/29/moniepoint-ceo-warns-ai-could-displace-millions-of-white-collar-workers/",
+        "source": "nairametrics.com",
+        "published": "2026-11-29T09:55:08+00:00",
+        "summary": "Moniepoint CEO Tosin Eniolorunda warns that AI could displace millions of white-collar workers as it takes on more cognitive tasks. The warning is a reminder that a changing job wrapper is not a verdict on a person's worth; transition plans have to help people carry their judgment and contribution into new work.",
+        "imageUrl": "https://cdn.nairametrics.com/wp-content/uploads/2026/11/Tosin-Eniolorunda-e1690821142107.webp",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "AI is being framed as a direct challenge to white-collar employment, not only manual work.",
+          "Workers need credible routes into changed roles before displacement becomes their whole story."
+        ]
+      },
+      {
+        "title": "AI Wealth Fund Could Finance Skills Training",
+        "url": "https://www.klsescreener.com/v2/news/view/1837526/AI_wealth_fund_could_finance_workers_skills_training_experts",
+        "source": "klsescreener.com",
+        "published": "2026-11-29T04:12:00+00:00",
+        "summary": "Experts in Malaysia are discussing an AI-based wealth fund that could finance worker training as technology changes jobs. The proposal moves beyond telling people to reskill: it asks whether the gains from AI can help pay for the time, teaching and security required to build new capability.",
+        "imageUrl": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/articles/1C6A16338E3ADC5020CF6214B3B6C6FD_low_11.jpg",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "The proposal connects AI-generated wealth with funding for workforce preparation.",
+          "Adaptation becomes more realistic when learning is backed by shared investment."
+        ]
+      },
+      {
+        "title": "Can AI Open Artistic Expression to Everyone?",
+        "url": "https://note.com/nifty_camel6322/n/n8376f14deda2?hl=en",
+        "source": "note.com",
+        "published": "2026-11-28T00:53:00+00:00",
+        "summary": "A reflection on generative AI and art weighs wider access to making against creators' understandable concern about the value of honed craft. The useful question is not whether expression has become effortless, but how taste, care and cultural judgment make new tools serve work worth sharing.",
+        "imageUrl": "https://assets.st-note.com/production/uploads/images/341178537/rectangle_large_type_2_493df17c886fef9cba1e0de1d03ca761.png?fit=bounds&quality=85&width=1280",
+        "stages": [
+          "Reclaim Value",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "Generative tools broaden access to creative expression while challenging familiar signals of expertise.",
+          "Human taste and responsibility still shape what deserves to be made and shared."
+        ]
+      },
+      {
+        "title": "Young Professionals Graduate in AI Skills Program",
+        "url": "https://leadership.ng/18-young-professionals-graduate-as-esg-forum-pushes-ai-skills-inclusion/",
+        "source": "leadership.ng",
+        "published": "2026-11-28T20:11:47+00:00",
+        "summary": "An ESG Forum mentorship program graduated 18 young professionals after six months of support focused on AI skills and inclusion. Small cohort programs do not resolve labor-market disruption on their own, but they demonstrate what a real transition path looks like: guidance, practice, relationships and a visible next step.",
+        "imageUrl": "https://leadership.ng/wp-content/uploads/2026/11/Screenshot_2026-11-28-15-23-09-544_com.whatsapp-edit.jpg",
+        "stages": [
+          "Become AI Ready",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The program paired AI-skills development with mentorship and inclusion.",
+          "Career renewal needs supported practice and relationships, not just access to tools."
+        ]
+      },
+      {
+        "title": "Can AI Strengthen Career Education?",
+        "url": "https://note.com/quirky_weasel402/n/nac08c3cf5469?hl=en",
+        "source": "note.com",
+        "published": "2026-11-27T22:27:00+00:00",
+        "summary": "A career-education essay argues that AI can support self-understanding and exploration when learners still practice interpreting information and making their own decisions. That distinction matters: a career path is not a recommendation generated for someone, but a capacity they develop to choose and revise a future.",
+        "imageUrl": "https://assets.st-note.com/production/uploads/images/341831252/rectangle_large_type_2_6d761a2476d664eebfeded603371491c.png?fit=bounds&quality=85&width=1280",
+        "stages": [
+          "Unhook Identity",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "AI can expand career exploration without replacing personal judgment.",
+          "Career education should strengthen self-understanding alongside technical fluency."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-11-28-ai-changes-the-terms-of-work": {
     "slug": "2026-11-28-ai-changes-the-terms-of-work",
     "date": "2026-11-28",
