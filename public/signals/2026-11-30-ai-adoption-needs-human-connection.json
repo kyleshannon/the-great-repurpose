@@ -1,0 +1,76 @@
+{
+  "slug": "2026-11-30-ai-adoption-needs-human-connection",
+  "date": "2026-11-30",
+  "title": "AI Adoption Needs Human Connection",
+  "pattern": "Neysa is framing AI deployment as a workforce-development challenge, while Canva's layoffs test how leaders explain an AI-era restructuring. A creative-industry reflection, global worker research on connection, and a call for systemic redesign all point to the same tension: organizations can redesign work with AI only if they also protect the judgment, relationships and learning that make people able to shape the change.",
+  "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+  "imageUrl": "https://media.assettype.com/analyticsinsight%2F2026-11-30%2F65len3cx%2FSwapna-Uchil-CHRO-Neysa.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+  "stories": [
+    {
+      "title": "Neysa Tackles the AI Skills Gap",
+      "url": "https://www.analyticsinsight.net/interview/closing-the-ai-skills-gap-neysas-approach-to-talent-and-workforce-development",
+      "source": "analyticsinsight.net",
+      "published": "",
+      "summary": "Neysa's workforce-development approach treats enterprise AI adoption as a talent challenge, not just a software rollout. As workers are asked to direct and supervise AI in real systems, their value rests increasingly on judgment, accountability and the ability to learn alongside the technology.",
+      "imageUrl": "https://media.assettype.com/analyticsinsight%2F2026-11-30%2F65len3cx%2FSwapna-Uchil-CHRO-Neysa.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "Enterprise deployment is increasing demand for specialized AI capability.",
+        "The work includes designing, directing and supervising AI inside real systems."
+      ]
+    },
+    {
+      "title": "Canva Layoffs Test AI-Era Leadership",
+      "url": "https://www.forbes.com/sites/cindyrodriguezconstable/2026/11/30/canva-layoffs-show-how-leaders-narrate-ai-era-restructuring/",
+      "source": "forbes.com",
+      "published": "",
+      "summary": "Canva's leaders say AI did not replace the workers affected by its cuts, while other companies have named AI more directly in restructuring explanations. The distinction matters because people need honest accounts of what changed in a role before they can separate their worth from a job wrapper that is being redrawn.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity"],
+      "keyPoints": [
+        "Leaders are making different claims about AI's role in workforce cuts.",
+        "Clear explanations shape whether workers can navigate a changed role with agency."
+      ]
+    },
+    {
+      "title": "Creative Work Shifts Beyond Production",
+      "url": "https://note.com/cns_media/n/n1a649677aa9e?hl=en",
+      "source": "note.com",
+      "published": "",
+      "summary": "A FINDERS collection asks what remains for people in advertising and creative work as AI can produce ads, reports and photographs. Its useful opening is upstream of output: taste, client relationships and judgment about what deserves to be made become more visible when production is easier to automate.",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/340622248/rectangle_large_type_2_b36cf1ffb430c9bbf1dac1c77f24e5d2.jpeg?fit=bounds&quality=85&width=1280",
+      "stages": ["Reclaim Value", "Relaunch Yourself"],
+      "keyPoints": [
+        "AI can now assist with many familiar creative production tasks.",
+        "Creative value shifts toward taste, relationships and decisions about meaning."
+      ]
+    },
+    {
+      "title": "AI Raises Stakes for Human Connection",
+      "url": "https://www.digitaljournal.com/article/as-ai-transforms-the-workplace-human-connection-is-becoming-more-important-than-ever/",
+      "source": "digitaljournal.com",
+      "published": "",
+      "summary": "Research involving 19,000 workers across 18 countries finds that AI is changing both work and the reasons people value being physically present with colleagues. Employers cannot treat connection as a leftover benefit: relationships and trust are part of the human infrastructure that lets people adapt together.",
+      "imageUrl": "https://www.digitaljournal.com/wp-content/uploads/2022/05/20220510_180953-scaled.jpg",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": [
+        "The research spans 19,000 workers in 18 countries.",
+        "Human relationships remain central as workplaces adopt AI."
+      ]
+    },
+    {
+      "title": "AI Productivity Requires Systemic Redesign",
+      "url": "https://www.livemint.com/opinion/online-views/ais-productivity-promise-businesses-need-systemic-redesign-unlock-artificial-intelligence-11795959762884.html",
+      "source": "livemint.com",
+      "published": "",
+      "summary": "Mint argues that companies will not realize AI's productivity promise by adding generative tools on top of existing processes. Systemic redesign can create new opportunities, but people need a real role in defining the work, capabilities and outcomes that the redesigned system serves.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/30/1600x900/logo/2-0-1431885341-edit-DSC-4346-0_1679744377347_1796021217426_7Qwn_30df3514-b8ee-4c8a-a531-ade136125141_Wkbu.jpg",
+      "stages": ["Relaunch Yourself"],
+      "keyPoints": [
+        "AI creates more value when organizations rethink processes rather than merely layer on tools.",
+        "Redesign should give people visible agency in the work that follows."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
