@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-01-human-work-needs-more-than-a-title",
+  "date": "2026-12-01",
+  "title": "Human Work Needs More Than A Title",
+  "pattern": "Newsweek traces AI's effect on job titles while Forbes examines both workforce forecasting and the off-the-record work that resists automation. New Jersey's call for worker protection and a Fortune argument for repositioning every worker make the same human tension visible: as roles become less stable and more comparable to AI, people need honest systems for naming their contribution, protecting their income and carrying their judgment into what comes next.",
+  "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+  "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2286288443-b9da22.png?w=1200&crop=1",
+  "stories": [
+    {
+      "title": "AI Is Rewriting the Rules of Job Titles",
+      "url": "https://www.newsweek.com/ai-is-rewriting-the-rules-of-job-titles-12774388",
+      "source": "newsweek.com",
+      "published": "2026-12-01T19:13:00+00:00",
+      "summary": "Newsweek reports that AI is changing job titles and career paths as companies move toward skills-based roles and more flexible ways of working. When the label on a role changes faster than a person's actual capacity, people need language that separates their worth from the old job wrapper.",
+      "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2286288443-b9da22.png?w=1200&crop=1",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": [
+        "Companies are shifting toward skills-based roles and flexible career paths.",
+        "A changing title should not be mistaken for a disappearing human contribution."
+      ]
+    },
+    {
+      "title": "Forecasting AI's Impact on Future Work",
+      "url": "https://www.forbes.com/sites/ulrichboser/2026/11/30/forecasting-ais-impact-on-the-future-of-work/",
+      "source": "forbes.com",
+      "published": "2026-11-30T09:19:00+00:00",
+      "summary": "Forbes considers how AI may displace jobs, change workforce demand and make real-time forecasting more important for leaders. Better forecasts can help institutions prepare before disruption becomes a personal crisis, but they matter only if people can use the signal to make real choices about learning and direction.",
+      "imageUrl": "",
+      "stages": ["Become AI Ready", "Relaunch Yourself"],
+      "keyPoints": [
+        "AI is changing both job demand and the skills organizations need.",
+        "Real-time forecasting can support earlier, more human-centered preparation."
+      ]
+    },
+    {
+      "title": "Hidden Work Holds Back Enterprise AI",
+      "url": "https://www.forbes.com/councils/forbesbusinessdevelopmentcouncil/2026/12/01/the-off-the-record-work-problem-holding-back-enterprise-ai/",
+      "source": "forbes.com",
+      "published": "2026-12-01T04:00:00+00:00",
+      "summary": "A Forbes Council contributor argues that the undocumented layer of work is a major obstacle to replacing whole roles with AI. The story is a useful corrective to broad automation claims: much human value lives in context, handoffs and judgment that organizations have not made visible enough to redesign responsibly.",
+      "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6b0d85c7488c5eb95d09488d/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "stages": ["Reclaim Value", "Become AI Ready"],
+      "keyPoints": [
+        "Undocumented work remains a barrier to replacing entire roles with AI.",
+        "Making hidden context visible is part of responsible work redesign."
+      ]
+    },
+    {
+      "title": "New Jersey Should Protect Workers Through AI Change",
+      "url": "https://www.yahoo.com/news/us/articles/ai-layoffs-coming-jersey-protect-180109743.html",
+      "source": "yahoo.com",
+      "published": "2026-11-29T10:02:00+00:00",
+      "summary": "An opinion piece argues that New Jersey's affordability agenda must consider whether families retain secure incomes as AI transforms work. It puts a public question beside individual anxiety: transitions are not only about personal resilience when job loss can reshape a household's ability to stay secure.",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/6bebcc5b12a74cc657885155ec57897541ea6ef3cc215d2a85b79864ecc97921/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnj_com_articles_950%2F07eb11f0dac6cd20c6e0152ec79146eb.jpg",
+      "stages": ["Unhook Identity", "Relaunch Yourself"],
+      "keyPoints": [
+        "AI-related job disruption has consequences for household income and security.",
+        "Public policy can help make career transition less isolating."
+      ]
+    },
+    {
+      "title": "Every Worker Now Needs a Clearer Human Value",
+      "url": "https://www.yahoo.com/lifestyle/articles/ai-just-turned-every-human-121500638.html",
+      "source": "yahoo.com",
+      "published": "2026-11-30T04:15:00+00:00",
+      "summary": "Fortune argues that workers are increasingly compared with, and blended alongside, AI alternatives even when their jobs are not directly threatened. The practical challenge is not merely self-promotion; it is clarifying the judgment, relationships and outcomes that make a person's contribution distinct in a changed market.",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/890a251e3476399c28eefc732a379cdc7a3b84004e0dd19c6f4fd9639f88d257/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2F93d76cb0bce642f34e1247c858c561d1.jpg",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": [
+        "Workers are being evaluated alongside AI even outside formal automation events.",
+        "Human value becomes clearer through judgment, relationships and meaningful outcomes."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}

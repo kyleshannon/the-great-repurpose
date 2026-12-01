@@ -1,5 +1,13 @@
 [
   {
+    "slug": "2026-12-01-human-work-needs-more-than-a-title",
+    "date": "2026-12-01",
+    "title": "Human Work Needs More Than A Title",
+    "pattern": "Newsweek traces AI's effect on job titles while Forbes examines both workforce forecasting and the off-the-record work that resists automation. New Jersey's call for worker protection and a Fortune argument for repositioning every worker make the same human tension visible: as roles become less stable and more comparable to AI, people need honest systems for naming their contribution, protecting their income and carrying their judgment into what comes next.",
+    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2286288443-b9da22.png?w=1200&crop=1"
+  },
+  {
     "slug": "2026-11-30-ai-adoption-needs-human-connection",
     "date": "2026-11-30",
     "title": "AI Adoption Needs Human Connection",
