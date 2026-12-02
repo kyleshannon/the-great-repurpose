@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-02-human-boundaries-shape-ai-work",
+    "date": "2026-12-02",
+    "title": "Human Boundaries Shape AI Work",
+    "pattern": "TBWA Australia, RMIT University and the Australian Writers' Guild are using a machine-resistant font to defend creative work, while Playtika's reported AI-linked layoffs show the pressure on existing roles. Amazon's controlled WorkSpaces agents and employers' renewed emphasis on human skills make the other half of the story visible: AI work needs clear rules about what systems may do, what people remain accountable for, and how human contribution is recognized.",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://campaignbrief.com/wp-content/uploads/2026/12/sans-ai-1-scramble-2560x1600-2-1024x640.jpeg"
+  },
+  {
     "slug": "2026-12-01-human-work-needs-more-than-a-title",
     "date": "2026-12-01",
     "title": "Human Work Needs More Than A Title",
@@ -2117,6 +2130,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-02-human-boundaries-shape-ai-work": {
+    "slug": "2026-12-02-human-boundaries-shape-ai-work",
+    "date": "2026-12-02",
+    "title": "Human Boundaries Shape AI Work",
+    "pattern": "TBWA Australia, RMIT University and the Australian Writers' Guild are using a machine-resistant font to defend creative work, while Playtika's reported AI-linked layoffs show the pressure on existing roles. Amazon's controlled WorkSpaces agents and employers' renewed emphasis on human skills make the other half of the story visible: AI work needs clear rules about what systems may do, what people remain accountable for, and how human contribution is recognized.",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://campaignbrief.com/wp-content/uploads/2026/12/sans-ai-1-scramble-2560x1600-2-1024x640.jpeg",
+    "stories": [
+      {
+        "title": "A Font Designed to Protect Human Creativity",
+        "url": "https://campaignbrief.com/tbwaaustralia-launches-sans-ai-font-with-rmit-and-the-australian-writers-guild-to-protect-human-creativity-from-ai-crawlers/",
+        "source": "campaignbrief.com",
+        "published": "2026-12-02T03:55:05+00:00",
+        "summary": "TBWA Australia, RMIT University and the Australian Writers' Guild have launched Sans AI, a font intended to stay readable to people while resisting large-language-model crawlers. The experiment turns a broad creative-rights debate into a practical question: where should creators draw boundaries around work they want humans to encounter and value?",
+        "imageUrl": "https://campaignbrief.com/wp-content/uploads/2026/12/sans-ai-1-scramble-2560x1600-2-1024x640.jpeg",
+        "stages": [
+          "Reclaim Value",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The project joins an agency, university, writers' guild and font makers around a machine-resistant typeface.",
+          "Creative value includes the right to set terms for how work is read, reused and recognized."
+        ]
+      },
+      {
+        "title": "Playtika Cuts Jobs Amid AI Change",
+        "url": "https://www.i24news.tv/en/news/israel/technology-science/artc-because-of-ai-israeli-gaming-company-lays-off-15-of-its-workforce",
+        "source": "i24news.tv",
+        "published": "2026-12-02T10:36:00+00:00",
+        "summary": "i24NEWS reports that Israeli gaming company Playtika is expected to cut about 375 jobs worldwide, including positions in Israel, in a move connected to AI. A workforce reduction is not just a technology story; it asks whether people receive a credible path to translate their experience when the role around it changes.",
+        "imageUrl": "https://cdn.i24news.tv/uploads/b5/00/16/93/eb/1e/39/73/c6/8d/08/4c/dd/e5/7f/e4/b5001693eb1e3973c68d084cdde57fe4.jpg",
+        "stages": [
+          "Unhook Identity",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "The reported reduction affects roughly 15% of Playtika's workforce.",
+          "Career transition needs to address people's capabilities, not only the positions being removed."
+        ]
+      },
+      {
+        "title": "Human Value in an Agentic Workplace",
+        "url": "https://note.com/agile_turtle8736/n/na2adfb599435?hl=en",
+        "source": "note.com",
+        "published": "2026-11-30T01:00:00+00:00",
+        "summary": "A reflection on Japan's public discussion of AI and work considers businesses that automate administrative tasks with AI agents while growing with smaller teams. It surfaces the personal question beneath those efficiency claims: workers need a way to name the judgment, direction and responsibility they bring when routine tasks are increasingly delegated.",
+        "imageUrl": "https://assets.st-note.com/production/uploads/images/342478996/rectangle_large_type_2_5050c4bea13b7b98d96b4d04d0b63a01.png?fit=bounds&quality=85&width=1280",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "AI agents can automate administrative work while allowing smaller teams to scale.",
+          "Human contribution becomes clearer through direction, judgment and accountability."
+        ]
+      },
+      {
+        "title": "AWS Adds Guardrails to Workplace AI Agents",
+        "url": "https://www.techrepublic.com/article/news-aws-workspaces-ai-agent-controls/",
+        "source": "techrepublic.com",
+        "published": "2026-12-01T10:03:06+00:00",
+        "summary": "Amazon WorkSpaces is bringing AI agents into public preview with IT controls over models, files, tools and permissions, according to TechRepublic. The design choice matters because agentic work is not simply a matter of access: people need visible authority, limits and responsibility around what an agent can act on.",
+        "imageUrl": "https://assets.techrepublic.com/uploads/2026/12/aws-reinvent-workspaces-ai-agents.jpg?f=jpeg",
+        "stages": [
+          "Become AI Ready",
+          "Discover Purpose"
+        ],
+        "keyPoints": [
+          "IT teams can set controls for the models, files, tools and permissions available to agents.",
+          "Good AI adoption makes human authority and accountability more explicit, not less."
+        ]
+      },
+      {
+        "title": "Employers Put Greater Weight on Human Skills",
+        "url": "https://www.insidehighered.com/news/students/careers/2026/12/02/ai-era-employers-want-workers-human-skills",
+        "source": "insidehighered.com",
+        "published": "2026-12-02T08:00:00+00:00",
+        "summary": "Inside Higher Ed reports that employers expect human skills to matter more in the AI era, with nearly half saying AI will increase the value of a college degree. The useful signal is not that credentials alone solve transition, but that communication, judgment and the ability to work with others remain central to building a durable career.",
+        "imageUrl": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-12/Student_job_interview_GettyImages-1278742757_edit.jpg?itok=yPdhZRMJ",
+        "stages": [
+          "Reclaim Value",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "Employers surveyed expect human skills to gain importance alongside AI adoption.",
+          "Career resilience rests on demonstrable judgment, communication and collaboration."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-01-human-work-needs-more-than-a-title": {
     "slug": "2026-12-01-human-work-needs-more-than-a-title",
     "date": "2026-12-01",
