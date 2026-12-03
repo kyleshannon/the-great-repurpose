@@ -1,5 +1,13 @@
 [
   {
+    "slug": "2026-12-03-as-ai-takes-execution-judgment-moves-upstream",
+    "date": "2026-12-03",
+    "title": "As AI Takes Execution, Judgment Moves Upstream",
+    "pattern": "Beacon's research is prompting a new question about the value of engineering experience as AI frees time and sales hiring grows, while a Forbes technology leader argues that software factories are investing in production faster than proof and release assurance. A SHElikes reskilling program, Playtika's reported 15% workforce cut, and NHK's examination of an \"intelligence explosion\" all bring the human stakes into view: people need credible ways to build judgment, demonstrate it and carry it into work whose execution layer is changing fast.",
+    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready"],
+    "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6b0eff02ecb5956baf3db120/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds"
+  },
+  {
     "slug": "2026-12-02-human-boundaries-shape-ai-work",
     "date": "2026-12-02",
     "title": "Human Boundaries Shape AI Work",

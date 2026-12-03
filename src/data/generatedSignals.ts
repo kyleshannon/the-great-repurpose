@@ -3,6 +3,18 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-03-as-ai-takes-execution-judgment-moves-upstream",
+    "date": "2026-12-03",
+    "title": "As AI Takes Execution, Judgment Moves Upstream",
+    "pattern": "Beacon's research is prompting a new question about the value of engineering experience as AI frees time and sales hiring grows, while a Forbes technology leader argues that software factories are investing in production faster than proof and release assurance. A SHElikes reskilling program, Playtika's reported 15% workforce cut, and NHK's examination of an \"intelligence explosion\" all bring the human stakes into view: people need credible ways to build judgment, demonstrate it and carry it into work whose execution layer is changing fast.",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready"
+    ],
+    "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6b0eff02ecb5956baf3db120/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds"
+  },
+  {
     "slug": "2026-12-02-human-boundaries-shape-ai-work",
     "date": "2026-12-02",
     "title": "Human Boundaries Shape AI Work",
@@ -2130,6 +2142,101 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-03-as-ai-takes-execution-judgment-moves-upstream": {
+    "slug": "2026-12-03-as-ai-takes-execution-judgment-moves-upstream",
+    "date": "2026-12-03",
+    "title": "As AI Takes Execution, Judgment Moves Upstream",
+    "pattern": "Beacon's research is prompting a new question about the value of engineering experience as AI frees time and sales hiring grows, while a Forbes technology leader argues that software factories are investing in production faster than proof and release assurance. A SHElikes reskilling program, Playtika's reported 15% workforce cut, and NHK's examination of an \"intelligence explosion\" all bring the human stakes into view: people need credible ways to build judgment, demonstrate it and carry it into work whose execution layer is changing fast.",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready"
+    ],
+    "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6b0eff02ecb5956baf3db120/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+    "stories": [
+      {
+        "title": "AI Is Changing Engineering, Sales and Experience Value",
+        "url": "https://www.forbes.com/sites/dianehamilton/2026/12/03/how-ai-is-changing-the-value-of-engineering-sales-and-experience/",
+        "source": "forbes.com",
+        "published": "2026-12-03T00:00:00+00:00",
+        "summary": "Forbes reports on Beacon research suggesting AI could free nearly 10 hours a week, alongside a shift toward sales hiring and fresh questions about the value of engineering experience. The important work is not simply saving time; it is making visible the judgment, customer understanding and tradeoffs people contribute once routine execution becomes cheaper.",
+        "imageUrl": "",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "Beacon's research suggests AI could free nearly 10 hours of work each week.",
+          "The value of experience increasingly includes judgment, context and the ability to make consequential choices."
+        ]
+      },
+      {
+        "title": "Software Factories Need Assurance, Not Just Output",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/02/every-ai-software-factory-has-two-jobs-are-companies-investing-in-both/",
+        "source": "forbes.com",
+        "published": "2026-12-02T05:45:00+00:00",
+        "summary": "A Forbes Technology Council article separates the work of building software from proving that it meets release requirements, warning that investment in more productive agents can outrun investment in assurance. As AI expands output, the human role does not disappear into supervision; it becomes more accountable for standards, evidence and the decision to release.",
+        "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6b0eff02ecb5956baf3db120/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "Software organizations must both build products and establish that they are ready for release.",
+          "Agent productivity makes assurance, evidence and accountable judgment more—not less—important."
+        ]
+      },
+      {
+        "title": "Reskilling Needs a Real Career Path",
+        "url": "https://note.com/xpotion88/n/n47ff33a438a4?hl=en",
+        "source": "note.com",
+        "published": "2026-12-01T03:46:00+00:00",
+        "summary": "A sponsored overview of SHElikes, a career school for women, frames AI-era reskilling around people wondering what to learn as their current jobs change and they consider new work. The question is larger than choosing a course: career support should help people identify portable strengths, test new capabilities and build a path they can actually carry forward.",
+        "imageUrl": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/573cb2eea8fd96b1da43a8528ac880c517d0229f.png",
+        "stages": [
+          "Unhook Identity",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "The article centers workers deciding what skills to learn as AI changes familiar jobs.",
+          "Useful reskilling connects learning to a credible next role, not just a catalogue of tools."
+        ]
+      },
+      {
+        "title": "Playtika's Layoffs Make Transition Concrete",
+        "url": "https://tribuna.com/en/casino/news/2026-12-03-playtika-cuts-15-of-workforce-in-second-round-of-aidriven-layoffs/",
+        "source": "tribuna.com",
+        "published": "2026-12-03T00:51:00+00:00",
+        "summary": "Tribuna reports that Playtika is cutting 15% of its global workforce—about 375 people—in a further round of reductions aimed at lowering operating costs amid AI-driven change. A layoff is not only an efficiency event; it exposes whether workers have enough recognition, support and room to translate their experience when a familiar role disappears.",
+        "imageUrl": "",
+        "stages": [
+          "Unhook Identity",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "The reported reduction affects roughly 375 people, or 15% of Playtika's global workforce.",
+          "Workforce transition needs to recognize capabilities that outlast the position being cut."
+        ]
+      },
+      {
+        "title": "NHK Examines Work in a Super AI Society",
+        "url": "https://note.com/mild_stork1176/n/necd99e012700?hl=en",
+        "source": "note.com",
+        "published": "2026-12-01T01:00:00+00:00",
+        "summary": "A reflection on NHK's new \"Super AI Society\" series describes a three-part program focused on work, creativity and humanity, beginning with an episode about an \"intelligence explosion\" and work. Public conversation matters here because people need language for more than task displacement: they need to ask what kind of contribution, creativity and life they want technology to support.",
+        "imageUrl": "https://assets.st-note.com/production/uploads/images/343272366/rectangle_large_type_2_d7134a00f2b30632f612d4d815d1dd31.png?fit=bounds&quality=85&width=1280",
+        "stages": [
+          "Unhook Identity",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "NHK's series puts work, creativity and humanity at the center of its AI discussion.",
+          "A useful public conversation asks what human contribution should become, not only which tasks machines can do."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-02-human-boundaries-shape-ai-work": {
     "slug": "2026-12-02-human-boundaries-shape-ai-work",
     "date": "2026-12-02",
