@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-04-the-workforce-transition-demands-honest-agency",
+  "date": "2026-12-04",
+  "title": "The Workforce Transition Demands Honest Agency",
+  "pattern": "The World Economic Forum's projected employment churn, shrinking entry-level IT roles for Indian engineering graduates, and a new push for layoff disclosures all describe the same transition from different angles. CFO Dive's report of renewed AI-linked cuts and Chinese enterprises' rapid adoption of AI agents make the human tension unavoidable: people need real routes into changing work, while institutions owe them clarity about what is changing, who benefits, and where judgment still belongs.",
+  "stages": [
+    "Unhook Identity",
+    "Reclaim Value",
+    "Become AI Ready",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://cdn.digitaltoday.co.kr/news/photo/202612/720354_667556_3355.jpg",
+  "stories": [
+    {
+      "title": "AI Era's Biggest Task Is Reskilling as Global Jobs Set to Rise by 89 Million by 2032",
+      "url": "https://www.digitaltoday.co.kr/en/view/134686/ai-era-biggest-task-is-reskilling-as-global-jobs-set-to-rise-by-89-million-by-2032",
+      "source": "digitaltoday.co.kr",
+      "published": "2026-12-03T05:43:37+00:00",
+      "summary": "The World Economic Forum projects 217 million new jobs and 128 million losses by 2032, leaving a net gain alongside extraordinary churn. With 64 percent of workers expected to need reskilling or upskilling, the question is not only whether work grows, but whether people can actually move into what comes next.",
+      "imageUrl": "https://cdn.digitaltoday.co.kr/news/photo/202612/720354_667556_3355.jpg",
+      "stages": ["Become AI Ready", "Relaunch Yourself"],
+      "keyPoints": [
+        "The forecast pairs net job growth with major displacement and transition.",
+        "Reskilling must become a practical bridge into new work, not a slogan after a role disappears."
+      ]
+    },
+    {
+      "title": "AI Jobs Boom: Are Indian Engineering Graduates Ready?",
+      "url": "https://www.thehindu.com/education/ai-jobs-boom-are-indian-engineering-graduates-ready/article71772341.ece",
+      "source": "thehindu.com",
+      "published": "2026-12-04T03:00:00+00:00",
+      "summary": "AI-related roles are growing in India even as entry-level IT opportunities contract, putting new engineering graduates in a difficult in-between. The story makes career readiness concrete: graduates need opportunities to learn emerging capabilities while still developing the judgment and experience that entry roles once supplied.",
+      "imageUrl": "https://th-i.thgim.com/public/education/xbz3wx/article71772462.ece/alternates/LANDSCAPE_1200/iStock-2223897380.jpg",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "Growing AI demand does not automatically create accessible starting points for graduates.",
+        "Early-career pathways need to develop both tool fluency and human judgment."
+      ]
+    },
+    {
+      "title": "These States Require Companies to Admit AI Is Taking Your Job in Layoffs",
+      "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895",
+      "source": "newsweek.com",
+      "published": "2026-12-04T04:34:25+00:00",
+      "summary": "Three states are requiring companies to disclose when AI is behind layoffs, bringing more visibility to a decision that can otherwise be framed as generic restructuring. Transparency cannot remove the harm of a lost role, but it gives workers, communities, and policymakers a more honest account of how automation is reshaping employment.",
+      "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2304930675.jpg?w=1200&crop=1",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": [
+        "Disclosure rules make AI's role in job cuts easier to see and debate.",
+        "Honest attribution is a starting point for fairer transition support."
+      ]
+    },
+    {
+      "title": "AI-Related Job Cuts Resurge in November",
+      "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+      "source": "cfodive.com",
+      "published": "2026-12-03T07:14:00+00:00",
+      "summary": "AI-linked layoffs rose again in November after three quieter months, renewing the argument over how directly the technology is affecting workforce decisions. The signal matters because organizations can treat efficiency as the whole story, while people are left to absorb the uncertainty and reconstruct their place in the work ahead.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity", "Relaunch Yourself"],
+      "keyPoints": [
+        "The renewed increase shows that AI's workforce effects remain uneven and contested.",
+        "Workers need more than an efficiency rationale when their role is changing or ending."
+      ]
+    },
+    {
+      "title": "China Focus: Chinese Enterprises Embrace AI to Reshape Workplace",
+      "url": "https://www.chinaview.cn/20261204/28b9a7b7a3fd40b5871ec97ab8b7a589/c.html",
+      "source": "chinaview.cn",
+      "published": "2026-12-03T22:12:00+00:00",
+      "summary": "Chinese enterprises are rapidly deploying AI agents across technology and IT work, according to the report cited in this overview. The workplace is being redesigned at the organizational level, which means people need a say in how new systems redistribute decisions, learning, responsibility, and the value of their contribution.",
+      "imageUrl": "",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "AI-agent adoption is moving from experimentation into workplace redesign.",
+        "Deployment choices determine whether people gain capability and voice or simply lose control."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
