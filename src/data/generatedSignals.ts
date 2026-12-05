@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-05-ai-needs-terms-people-can-trust",
+    "date": "2026-12-05",
+    "title": "AI Needs Terms People Can Trust",
+    "pattern": "Gallup finds employers still valuing durable human skills even as AI changes entry-level hiring, while HubSpot and Google's agent playbooks quietly shape how marketing teams work. SAP's reported restructuring, U.K. creators' demand to know how their work trains models, and King Charles's call for human-centred AI point to one shared need: organizations must make AI's rules, authorship and workforce consequences legible enough for people to participate with agency rather than discover the terms after the fact.",
+    "stages": [
+      "Reclaim Value",
+      "Unhook Identity",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://imagekit.gallup.com/fusion/tr:n-emd_soc_meta_og/POLL/76db8ab2-eded-417f-902f-25fa46804101.jpg"
+  },
+  {
     "slug": "2026-12-04-the-workforce-transition-demands-honest-agency",
     "date": "2026-12-04",
     "title": "The Workforce Transition Demands Honest Agency",
@@ -2155,6 +2168,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-05-ai-needs-terms-people-can-trust": {
+    "slug": "2026-12-05-ai-needs-terms-people-can-trust",
+    "date": "2026-12-05",
+    "title": "AI Needs Terms People Can Trust",
+    "pattern": "Gallup finds employers still valuing durable human skills even as AI changes entry-level hiring, while HubSpot and Google's agent playbooks quietly shape how marketing teams work. SAP's reported restructuring, U.K. creators' demand to know how their work trains models, and King Charles's call for human-centred AI point to one shared need: organizations must make AI's rules, authorship and workforce consequences legible enough for people to participate with agency rather than discover the terms after the fact.",
+    "stages": [
+      "Reclaim Value",
+      "Unhook Identity",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://imagekit.gallup.com/fusion/tr:n-emd_soc_meta_og/POLL/76db8ab2-eded-417f-902f-25fa46804101.jpg",
+    "stories": [
+      {
+        "title": "AI Is Changing Hiring, but Human Skills Still Valued Most",
+        "url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx",
+        "source": "news.gallup.com",
+        "published": "2026-12-01T07:00:00+00:00",
+        "summary": "Gallup reports that two-thirds of employers say AI has changed what they seek in entry-level workers, yet durable human skills remain highly valued. That distinction matters for people entering changed work: tool fluency can open a door, but judgment, communication and the ability to learn still shape the contribution a person can carry across roles.",
+        "imageUrl": "https://imagekit.gallup.com/fusion/tr:n-emd_soc_meta_og/POLL/76db8ab2-eded-417f-902f-25fa46804101.jpg",
+        "stages": [
+          "Reclaim Value",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "AI is changing the signals employers use in entry-level hiring.",
+          "Human capabilities remain a durable source of value as roles evolve."
+        ]
+      },
+      {
+        "title": "Your AI Agents Now Follow HubSpot And Google’s Playbooks—Most Marketing Teams Haven’t Even Read Them",
+        "url": "https://www.inc.com/robert-gillespie/vendor-ai-playbooks-marketing-teams-hubspot-google-workspace/91445011",
+        "source": "inc.com",
+        "published": "2026-12-04T12:11:00+00:00",
+        "summary": "Software vendors and Google are publishing instructions that increasingly shape how AI agents operate inside marketing stacks, even when teams have not examined them. The practical human task is governance: people need to understand the assumptions, permissions and goals embedded in their systems before those systems begin making choices on their behalf.",
+        "imageUrl": "",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "Agent behavior can be influenced by vendor playbooks that teams may not have reviewed.",
+          "AI readiness includes auditing the instructions and authority built into everyday tools."
+        ]
+      },
+      {
+        "title": "SAP Weighs 10,000 Job Cuts Again in Brutal 2026 AI Tech Layoff Cycle",
+        "url": "https://www.thestreet.com/employment/sap-10000-job-cuts-ai-restructuring",
+        "source": "thestreet.com",
+        "published": "2026-11-28T04:38:00+00:00",
+        "summary": "This report places SAP's potential 10,000 job cuts within a wider year of technology layoffs and AI-driven restructuring claims. For affected workers, the headline is not merely a number: it raises the need for honest explanation, transition support and a way to separate personal worth from an employer's changing cost and technology strategy.",
+        "imageUrl": "",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "Reported AI-era restructuring is unfolding alongside a broad technology layoff cycle.",
+          "People need transparent transition pathways when organizations redesign work."
+        ]
+      },
+      {
+        "title": "Creative Industries Tell UK Government to Force AI Firms to Reveal Training Data",
+        "url": "https://techxplore.com/news/2026-12-creative-industries-uk-ai-firms.html",
+        "source": "techxplore.com",
+        "published": "2026-12-03T12:30:00+00:00",
+        "summary": "Writers, artists and performers are asking the U.K. government to require disclosure of the training data behind generative AI, saying many creators do not know how their work is used or whether they consented. The issue is about more than compensation: authorship and trust require terms people can see, question and negotiate.",
+        "imageUrl": "",
+        "stages": [
+          "Reclaim Value",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "Creative workers are seeking visibility into how generative AI uses their work.",
+          "Consent and attribution help protect the human relationship to creative value."
+        ]
+      },
+      {
+        "title": "King Charles and Tech Giants Set Out Principles for Human-Centred AI",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-04/king-charles-and-tech-giants-set-out-principles-for-human-centred-ai",
+        "source": "usnews.com",
+        "published": "2026-12-03T23:35:00+00:00",
+        "summary": "King Charles convened major technology companies around principles for human-centred AI, bringing public attention to the values that should guide powerful systems. Principles only matter when they become choices people can recognize in hiring, design, creative rights and accountability, rather than reassurance detached from everyday consequences.",
+        "imageUrl": "",
+        "stages": [
+          "Become AI Ready",
+          "Discover Purpose"
+        ],
+        "keyPoints": [
+          "Human-centred AI principles need to show up in concrete institutional decisions.",
+          "Public commitments matter most when people can see how accountability works."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-04-the-workforce-transition-demands-honest-agency": {
     "slug": "2026-12-04-the-workforce-transition-demands-honest-agency",
     "date": "2026-12-04",
