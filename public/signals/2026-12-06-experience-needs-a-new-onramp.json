@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-06-experience-needs-a-new-onramp",
+  "date": "2026-12-06",
+  "title": "Experience Needs A New Onramp",
+  "pattern": "Narayana Murthy is urging Indian IT firms to redeploy and reskill people as coding and testing change, while the World Economic Forum's projections put the scale of skills disruption in view. A reflection on coordinating AI agents, a warning about junior work disappearing, and Cisco leader Anurag Dhingra's case for human skills all converge on the same challenge: if AI absorbs the practice work that once built confidence, institutions must deliberately create new ways for people to learn judgment, contribute and become experienced.",
+  "stages": [
+    "Reclaim Value",
+    "Become AI Ready",
+    "Relaunch Yourself",
+    "Unhook Identity"
+  ],
+  "imageUrl": "https://img.etimg.com/thumb/msid-136493065,width-1200,height-900,imgsize-74868,overlay-economictimes/articleshow.jpg",
+  "stories": [
+    {
+      "title": "Narayana Murthy Urges IT Firms to Redeploy Workers as AI Changes Coding",
+      "url": "https://economictimes.indiatimes.com/news/new-updates/ai-replacing-coding-and-testing-jobs-narayana-murthy-explains-what-indias-it-firms-should-do/articleshow/136492979.cms",
+      "source": "economictimes.indiatimes.com",
+      "published": "2026-12-06T00:00:00+00:00",
+      "summary": "Narayana Murthy argues that Indian IT firms should redeploy and reskill employees as AI takes on more coding and testing work, rather than treat displacement as inevitable. His emphasis on mathematics, communication and domestic AI capability points to a transition that requires employers to build real pathways for people, not merely demand that they adapt alone.",
+      "imageUrl": "https://img.etimg.com/thumb/msid-136493065,width-1200,height-900,imgsize-74868,overlay-economictimes/articleshow.jpg",
+      "stages": ["Relaunch Yourself", "Become AI Ready"],
+      "keyPoints": [
+        "Murthy calls for redeployment and reskilling as AI changes routine IT work.",
+        "Technical fluency and communication both matter in the next version of technology careers."
+      ]
+    },
+    {
+      "title": "World Economic Forum Sees Major Skills Change by 2032",
+      "url": "https://www.zeebiz.com/economy-infra/news-is-your-job-future-ready-64-of-workers-may-need-new-skills-by-2032-wef-406537",
+      "source": "zeebiz.com",
+      "published": "2026-12-06T00:00:00+00:00",
+      "summary": "A report on World Economic Forum projections says 64% of workers may need new skills by 2032, with employers expecting substantial change in core capabilities. The headline is not a demand for endless self-optimization; it is a reminder that workforce transition needs learning time, credible support and clearer signals about what new contribution looks like.",
+      "imageUrl": "",
+      "stages": ["Become AI Ready", "Relaunch Yourself"],
+      "keyPoints": [
+        "Employers expect a large share of core workforce skills to change by 2032.",
+        "Reskilling works best when people can connect new skills to a meaningful next role."
+      ]
+    },
+    {
+      "title": "Why Coordinating AI Agents Still Requires Human Direction",
+      "url": "https://note.com/gensnote/n/nae0441d362d5?hl=en",
+      "source": "note.com",
+      "published": "2026-12-06T00:00:00+00:00",
+      "summary": "This practitioner reflection describes a stalled attempt to assign work to a single AI agent and argues for dividing research, writing and verification among coordinated agents. Its useful human lesson is that delegation does not erase responsibility: people still need to frame the work, retain context and exercise judgment when automated pieces lose the thread.",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345064993/rectangle_large_type_2_3eb652d385deeffcaa598a1b33dfd088.png?fit=bounds&quality=85&width=1280",
+      "stages": ["Reclaim Value", "Become AI Ready"],
+      "keyPoints": [
+        "Multiple agents need clear scopes and human-held context to work together.",
+        "Judgment and coordination become more visible when execution is distributed."
+      ]
+    },
+    {
+      "title": "If AI Does Junior Work, How Will People Gain Experience?",
+      "url": "https://goodmenproject.com/featured-content/if-ai-does-the-junior-work-how-will-young-people-become-experienced/",
+      "source": "goodmenproject.com",
+      "published": "2026-12-06T00:00:00+00:00",
+      "summary": "This essay asks what happens when AI absorbs the beginner tasks through which graduates once built competence, experience and professional judgment. The question reaches beyond entry-level hiring: organizations need to design new practice, mentorship and feedback loops so emerging workers can still become trusted contributors.",
+      "imageUrl": "https://goodmenproject.com/wp-content/uploads/2026/11/iStock-1371325594.jpg",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": [
+        "Junior work has traditionally been a pathway to judgment, not just low-cost execution.",
+        "Mentorship and structured practice can become essential career infrastructure."
+      ]
+    },
+    {
+      "title": "AI Is Redefining Human Skills and Leadership at Work",
+      "url": "https://www.forbes.com/sites/dianehamilton/2026/12/06/how-ai-is-redefining-human-skills-and-leadership-at-work/",
+      "source": "forbes.com",
+      "published": "2026-12-06T00:00:00+00:00",
+      "summary": "Cisco SVP Anurag Dhingra discusses how AI is changing the human skills employees need and the leadership organizations require. The durable opportunity is not to compete with AI at its own task speed, but to strengthen the capabilities that help people set direction, build trust and turn new tools into better collective work.",
+      "imageUrl": "",
+      "stages": ["Reclaim Value", "Relaunch Yourself"],
+      "keyPoints": [
+        "Leadership must help people translate AI capability into human-centered work.",
+        "Trust, direction and communication gain importance as tasks change."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
