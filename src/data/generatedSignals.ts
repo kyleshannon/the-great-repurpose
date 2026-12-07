@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-07-preparation-must-keep-pace-with-adoption",
+    "date": "2026-12-07",
+    "title": "Preparation Must Keep Pace With Adoption",
+    "pattern": "The World Economic Forum's projection of 128 million displaced jobs and the European Central Bank's evidence of workers weighing AI's productivity gains against fear show adoption outrunning people's sense of security. A debate over AI music revenue, employers redesigning jobs around agent-ready tasks, and educators preparing students for social development and careers point to the same responsibility: institutions must give people the skills, protections and practice to shape AI's arrival rather than simply absorb its consequences.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Unhook Identity",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://cf-images.assettype.com/sunstar%2F2024-05%2F39de4c56-e3f7-4b8c-b20b-483605740cde%2FSunStar%20Business.jpg?rect=0%2C28%2C750%2C394&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+  },
+  {
     "slug": "2026-12-06-experience-needs-a-new-onramp",
     "date": "2026-12-06",
     "title": "Experience Needs A New Onramp",
@@ -2181,6 +2194,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-07-preparation-must-keep-pace-with-adoption": {
+    "slug": "2026-12-07-preparation-must-keep-pace-with-adoption",
+    "date": "2026-12-07",
+    "title": "Preparation Must Keep Pace With Adoption",
+    "pattern": "The World Economic Forum's projection of 128 million displaced jobs and the European Central Bank's evidence of workers weighing AI's productivity gains against fear show adoption outrunning people's sense of security. A debate over AI music revenue, employers redesigning jobs around agent-ready tasks, and educators preparing students for social development and careers point to the same responsibility: institutions must give people the skills, protections and practice to shape AI's arrival rather than simply absorb its consequences.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Unhook Identity",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://cf-images.assettype.com/sunstar%2F2024-05%2F39de4c56-e3f7-4b8c-b20b-483605740cde%2FSunStar%20Business.jpg?rect=0%2C28%2C750%2C394&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "stories": [
+      {
+        "title": "World Economic Forum Projects 128 Million Jobs Lost by 2032",
+        "url": "https://www.sunstar.com.ph/cebu/wef-128m-jobs-lost-to-global-workforce-shifts",
+        "source": "sunstar.com.ph",
+        "published": "2026-12-07T02:58:00+00:00",
+        "summary": "A report on World Economic Forum projections says 128 million jobs could be displaced worldwide by 2032 as AI, automation and other structural shifts reshape industries. The number matters less as a forecast than as a call for practical transition systems: people need time, support and credible paths to carry their value into changing work.",
+        "imageUrl": "https://cf-images.assettype.com/sunstar%2F2024-05%2F39de4c56-e3f7-4b8c-b20b-483605740cde%2FSunStar%20Business.jpg?rect=0%2C28%2C750%2C394&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The WEF projection places AI alongside broader forces reshaping employment through 2032.",
+          "Workforce transition needs more than a warning; it needs real routes into new contribution."
+        ]
+      },
+      {
+        "title": "Workers Weigh AI Productivity Against Job and Privacy Fears",
+        "url": "https://cyprus-mail.com/2026/12/07/ai-adoption-rising-as-workers-weigh-productivity-gains-against-job-fears",
+        "source": "cyprus-mail.com",
+        "published": "2026-12-07T05:30:00+00:00",
+        "summary": "An ECB blog post finds euro-area workers increasingly using AI for productivity while remaining concerned about job loss, privacy and the reliability of AI-generated information. Those concerns are not resistance to progress; they are signals that adoption earns trust when people can understand the terms, risks and limits of the tools entering their work.",
+        "imageUrl": "https://cyprus-mail.com/wp-content/uploads/2026/02/Ai-artificial-intelligence-EU-european.jpg",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "Workers see productivity potential alongside concerns about displacement, privacy and reliability.",
+          "Trustworthy adoption depends on people having agency and usable information about AI systems."
+        ]
+      },
+      {
+        "title": "AI Music Creators Face New Questions of Creativity and Integrity",
+        "url": "https://note.com/lith6620/n/n15bd9888ee95?hl=en",
+        "source": "note.com",
+        "published": "2026-12-06T16:00:00+00:00",
+        "summary": "A creator reflects on YouTube's decision to exclude fully AI-generated songs from subscription-revenue distribution and asks what creators will now be judged on. The question is larger than music: as generative systems expand, people need clearer ways to demonstrate authorship, intention and the distinctive human judgment behind their work.",
+        "imageUrl": "https://assets.st-note.com/production/uploads/images/345479440/rectangle_large_type_2_87874177d216521d253de49d79f6ece8.png?fit=bounds&quality=85&width=1280",
+        "stages": [
+          "Reclaim Value",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "YouTube's policy change raises practical questions about the status of fully AI-generated music.",
+          "Creative work needs legible signals of authorship, intention and integrity."
+        ]
+      },
+      {
+        "title": "Companies Are Redesigning Jobs Around Tasks AI Agents Can Do",
+        "url": "https://www.unite.ai/workplace-ai-in-2027-companies-will-redesign-jobs-around-tasks-agents-can-do/",
+        "source": "unite.ai",
+        "published": "2026-12-05T14:00:00+00:00",
+        "summary": "This analysis argues that companies will increasingly redesign roles around tasks AI agents can complete, including work that once gave junior employees essential practice. The opportunity is not simply faster task completion; employers must preserve feedback, mentorship and deliberate learning so people can still develop the judgment that automation cannot supply on its own.",
+        "imageUrl": "https://www.unite.ai/wp-content/uploads/2026/11/jade-2027-hero.jpg",
+        "stages": [
+          "Become AI Ready",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "Job redesign may shift routine tasks to agents before organizations have replaced their learning value.",
+          "Practice, feedback and mentorship remain essential for building human judgment."
+        ]
+      },
+      {
+        "title": "Preparing Students for Life in the Age of AI",
+        "url": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/07/preparing-students-life-age-ai",
+        "source": "insidehighered.com",
+        "published": "2026-12-07T08:00:00+00:00",
+        "summary": "At ExcelinEd's National Summit on Education, speakers examined how AI is changing students' social development and career readiness. Preparing young people for this era means more than teaching tool use: education must help them build discernment, relationships and a durable sense of contribution as the shape of work changes.",
+        "imageUrl": "https://www.insidehighered.com/sites/default/files/styles/large/public/2026-12/IMG_4548%20copy.jpg?itok=OE7w1uWc",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "Education leaders are connecting AI readiness to students' social development and career preparation.",
+          "Tool fluency is strongest when paired with discernment, relationships and a sense of contribution."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-06-experience-needs-a-new-onramp": {
     "slug": "2026-12-06-experience-needs-a-new-onramp",
     "date": "2026-12-06",
