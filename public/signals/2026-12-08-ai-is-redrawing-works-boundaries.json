@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-08-ai-is-redrawing-works-boundaries",
+  "date": "2026-12-08",
+  "title": "AI Is Redrawing Work's Boundaries",
+  "pattern": "Cognizant's estimate that physical AI brings another $1 trillion of U.S. work within reach, Mustafa Suleyman's revised white-collar automation timeline, and forecasts for 2027 all widen the map of work AI may touch. A talent-strategy call and graduates caught between AI-assisted applications and AI screening show the human tension beneath that map: institutions must create credible ways for people to build capability and demonstrate value while the boundaries of a job move around them.",
+  "stages": [
+    "Unhook Identity",
+    "Become AI Ready",
+    "Reclaim Value"
+  ],
+  "imageUrl": "https://goodmenproject.com/wp-content/uploads/2026/11/graduation-cap-on-laptop-istock-2195462433.jpg",
+  "stories": [
+    {
+      "title": "The Future of Work Demands a New Talent Strategy",
+      "url": "https://www.forbes.com/sites/michaeledmondson/2026/12/08/the-future-of-work-demands-a-new-talent-strategy/",
+      "source": "forbes.com",
+      "published": "2026-12-08T03:01:00+00:00",
+      "summary": "This argument calls on organizations to treat continuous learning and talent development as part of business strategy as AI reshapes jobs and careers. That is a useful correction to a narrow automation agenda: people need visible investment in new capabilities before role changes are presented as a fait accompli.",
+      "imageUrl": "",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "Workforce skills and continuous learning need to be built into strategy, not left to individual workers.",
+        "Talent systems can help people carry their contribution into changed roles."
+      ]
+    },
+    {
+      "title": "Physical AI Could Put Another $1 Trillion of U.S. Work Within Reach",
+      "url": "https://www.manilatimes.net/2026/12/08/tmt-newswire/pr-newswire/ai-for-physical-environments-puts-an-additional-1-trillion-of-us-work-within-reach-of-ai-new-cognizant-research-finds/2485670",
+      "source": "manilatimes.net",
+      "published": "2026-12-08T11:29:44+00:00",
+      "summary": "Cognizant's research says including physical AI raises average occupational exposure from 39% to 52%, extending AI's potential reach into construction, agriculture and healthcare. Yet it estimates only 5% of physical and hybrid tasks as fully automatable, leaving a central question of where expertise, accountability and care will be recognized and strengthened.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": [
+        "Physical AI broadens the set of tasks that may be assisted or automated across occupational groups.",
+        "Exposure is not the same as full automation; human expertise and accountability still matter."
+      ]
+    },
+    {
+      "title": "AI in 2027: Five Predictions on Automation and Work",
+      "url": "https://www.forbes.com/sites/charlestowersclark/2026/12/08/ai-in-2027-5-predictions-on-automation-and-the-future-of-work/",
+      "source": "forbes.com",
+      "published": "2026-12-08T02:28:00+00:00",
+      "summary": "A review of 2026 predictions looks ahead to valuation corrections, AI washing, job cuts and the next phase of automation. Forecasts can be noisy, but they make preparation concrete: workers and leaders need to identify the judgment, relationships and domain knowledge that remain valuable when the story about a role changes quickly.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity", "Become AI Ready"],
+      "keyPoints": [
+        "The piece revisits automation forecasts and the organizational consequences expected in 2027.",
+        "Planning is stronger when it focuses on durable human contribution rather than a single prediction."
+      ]
+    },
+    {
+      "title": "Mustafa Suleyman Revises His White-Collar Automation Timeline",
+      "url": "https://www.newsbytesapp.com/news/science/mustafa-suleyman-updates-timeline-for-ai-surpassing-white-collar-jobs/tldr",
+      "source": "newsbytesapp.com",
+      "published": "2026-12-08T00:59:00+00:00",
+      "summary": "Microsoft AI CEO Mustafa Suleyman has moved his expectation for AI surpassing white-collar jobs from an 18-month horizon to 2027–2028. The revision is a reminder that timelines are contested, but uncertainty is not an excuse for passivity: people need room to develop capabilities and agency before institutions redraw the terms of professional work.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity", "Become AI Ready"],
+      "keyPoints": [
+        "Suleyman's public estimate now places the milestone in 2027–2028.",
+        "Changing forecasts reinforce the need for practical preparation rather than attachment to one job label."
+      ]
+    },
+    {
+      "title": "AI Reshapes Hiring as Recent Graduates Face Job-Search Purgatory",
+      "url": "https://goodmenproject.com/featured-content/as-ai-reshapes-hiring-process-recent-college-grads-feel-stuck-in-job-search-purgatory/",
+      "source": "goodmenproject.com",
+      "published": "2026-12-08T03:00:02+00:00",
+      "summary": "Recent graduates are using AI to polish résumés and submit more applications, while employers deploy AI to screen the resulting volume. This escalating loop turns entry-level hiring into a test of system navigation rather than emerging potential, making human review, clearer signals of readiness and genuine first opportunities more important.",
+      "imageUrl": "https://goodmenproject.com/wp-content/uploads/2026/11/graduation-cap-on-laptop-istock-2195462433.jpg",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "AI-assisted applications and AI screening are increasing the volume and opacity of entry-level hiring.",
+        "Graduates need routes to demonstrate potential that do not depend solely on automated filters."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
