@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-09-when-ai-enters-the-org-chart",
+    "date": "2026-12-09",
+    "title": "When AI Enters The Org Chart",
+    "pattern": "Concept is raising money to onboard AI agents like colleagues, while Publicis is putting social, AI and creator work in one practice. At the same time, UWV is seeing AI-linked pressure in customer service, finance and advertising, Spotify is cutting staff, and 2027 forecasts widen the expected changes. The human task is no longer simply learning a tool: institutions must decide how people retain a credible place, pathway and voice when intelligence becomes another participant in the organization.",
+    "stages": [
+      "Reclaim Value",
+      "Become AI Ready",
+      "Unhook Identity",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/08153512/library-concept-raises-18m-to-teach-ai-agents-how-to-work-like-c.jpg"
+  },
+  {
     "slug": "2026-12-08-ai-is-redrawing-works-boundaries",
     "date": "2026-12-08",
     "title": "AI Is Redrawing Work's Boundaries",
@@ -2206,6 +2219,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-09-when-ai-enters-the-org-chart": {
+    "slug": "2026-12-09-when-ai-enters-the-org-chart",
+    "date": "2026-12-09",
+    "title": "When AI Enters The Org Chart",
+    "pattern": "Concept is raising money to onboard AI agents like colleagues, while Publicis is putting social, AI and creator work in one practice. At the same time, UWV is seeing AI-linked pressure in customer service, finance and advertising, Spotify is cutting staff, and 2027 forecasts widen the expected changes. The human task is no longer simply learning a tool: institutions must decide how people retain a credible place, pathway and voice when intelligence becomes another participant in the organization.",
+    "stages": [
+      "Reclaim Value",
+      "Become AI Ready",
+      "Unhook Identity",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/08153512/library-concept-raises-18m-to-teach-ai-agents-how-to-work-like-c.jpg",
+    "stories": [
+      {
+        "title": "Concept Raises $18M to Teach AI Agents How to Work Like Coworkers",
+        "url": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/",
+        "source": "cryptobriefing.com",
+        "published": "2026-12-08T20:35:20+00:00",
+        "summary": "Concept raised an $18 million seed round led by a16z and introduced Operator, an AI agent designed to be onboarded around company priorities like a new employee. Treating an agent as a colleague makes the organizational question unavoidable: leaders need to clarify which human judgments, relationships and accountabilities remain distinctly theirs.",
+        "imageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/08153512/library-concept-raises-18m-to-teach-ai-agents-how-to-work-like-c.jpg",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "Concept's $18 million seed round supports AI agents that learn company priorities through onboarding.",
+          "Bringing agents into workflows raises questions about human accountability and contribution."
+        ]
+      },
+      {
+        "title": "7 Generative AI Trends That Could Reshape Your Work In 2027",
+        "url": "https://www.forbes.com/sites/bernardmarr/2026/12/08/7-generative-ai-trends-that-could-reshape-your-work-in-2027/",
+        "source": "forbes.com",
+        "published": "2026-12-07T23:21:00+00:00",
+        "summary": "This 2027 outlook traces shifts from world models to AI copyright deals across work and entertainment. Forecasts are not a career plan, but they are a prompt to prepare deliberately: people can build domain fluency, judgment and creative range before a changing role forces the question under pressure.",
+        "imageUrl": "",
+        "stages": [
+          "Become AI Ready",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "The outlook identifies seven generative-AI developments expected to affect work and entertainment.",
+          "Preparation is more useful when it strengthens durable capabilities rather than chasing every prediction."
+        ]
+      },
+      {
+        "title": "Publicis Is Putting Social, AI and Creators Under One Roof",
+        "url": "https://wersm.com/publicis-le-truc-social-ai-creator-practice/",
+        "source": "wersm.com",
+        "published": "2026-12-07T23:26:26+00:00",
+        "summary": "Publicis is creating Le C.L.I.C., a practice that brings social, AI and creator work together inside Le Truc. The move shows how creative organizations are redesigning the center of the business, not merely adding software at the edges; people need a meaningful role in shaping the new collaboration model.",
+        "imageUrl": "https://wersm.com/wp-content/uploads/2026/12/LE-CLIC-570.jpeg.webp",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "Le C.L.I.C. combines social, AI and creator capabilities within Publicis's Le Truc operation.",
+          "The consolidation makes AI part of how creative work is organized and valued."
+        ]
+      },
+      {
+        "title": "Dutch Employment Agency Sees AI-Linked Declines Across Customer Service, Finance and Advertising",
+        "url": "https://www.aa.com.tr/en/europe/dutch-employment-agency-sees-decline-in-customer-service-finance-advertising-jobs-due-to-ai/4152946",
+        "source": "aa.com.tr",
+        "published": "2026-12-09T20:26:46.117000+00:00",
+        "summary": "The Dutch employment agency UWV reports more unemployment-benefit applications than average from customer service, finance and advertising, areas it links to AI-related change. The signal is not just displacement; it is a demand for credible transition routes that help people carry skills, dignity and economic security into the next role.",
+        "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/09/thumbs_b_c_c715fcaa65a8449e7b80dc5fcdf3121d.jpg",
+        "stages": [
+          "Relaunch Yourself",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "UWV sees elevated unemployment-benefit applications in several AI-exposed occupational areas.",
+          "Career transitions need real pathways, not just warnings about changing demand."
+        ]
+      },
+      {
+        "title": "Spotify to Cut 5% of Its Workforce, Sees More Reductions in 2027",
+        "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+        "source": "cnbc.com",
+        "published": "2026-12-09T10:33:14+00:00",
+        "summary": "Spotify plans to reduce its workforce by about 5% as part of a broader organizational shake-up that could continue into 2027. A workforce reduction is never merely an efficiency story for those affected: it changes identity, trust and the practical need to translate experience into a new contribution.",
+        "imageUrl": "https://image.cnbcfm.com/api/v1/image/108359673-1788866740719-gettyimages-2294072315-33a6549_spotify02_09072026.jpeg?v=1790698547&w=1920&h=1080",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "Spotify says roughly 5% of its workforce will be affected by planned reductions.",
+          "Organizational change requires people to reconnect experience with their next source of value."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-08-ai-is-redrawing-works-boundaries": {
     "slug": "2026-12-08-ai-is-redrawing-works-boundaries",
     "date": "2026-12-08",
