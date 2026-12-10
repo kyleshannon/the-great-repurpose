@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-10-who-carries-ais-changing-costs",
+  "date": "2026-12-10",
+  "title": "Who Carries AI's Changing Costs",
+  "pattern": "Oracle is pairing layoffs with AI hiring, Bank of America is putting AI into client service and workforce efficiency, and Adobe and OpenAI are expanding agentic tools for creative and customer work. A speculative forecast of AI's scientific trajectory and New Haven's new reskilling grant widen the same question: as institutions capture AI's gains, who receives a credible pathway, support and say in the transition?",
+  "stages": [
+    "Reclaim Value",
+    "Become AI Ready",
+    "Relaunch Yourself",
+    "Unhook Identity"
+  ],
+  "imageUrl": "https://www.newhavenindependent.org/wp-content/uploads/2026/12/workforce.jpg",
+  "stories": [
+    {
+      "title": "Oracle Prioritizes AI Hiring Amid Workforce Changes",
+      "url": "https://www.firstpost.com/tech/oracles-layoff-maths-co-ceo-explains-why-some-jobs-no-longer-add-up-as-ai-hiring-takes-priority-14065645.html",
+      "source": "firstpost.com",
+      "published": "2026-12-09T23:31:00+00:00",
+      "summary": "Oracle co-CEO Mike Sicilia described workforce changes alongside the company's growing investment in artificial intelligence and AI hiring. When a company redirects resources this way, the human question is not merely which roles shrink, but what meaningful routes people have to carry their experience into what comes next.",
+      "imageUrl": "",
+      "stages": ["Relaunch Yourself", "Unhook Identity"],
+      "keyPoints": [
+        "Oracle's leadership linked changing job priorities with greater investment in AI.",
+        "Workforce shifts need credible pathways for people affected by changing organizational priorities."
+      ]
+    },
+    {
+      "title": "Bank of America Uses AI for Clients and Workforce Efficiency",
+      "url": "https://www.forbes.com/sites/randybean/2026/12/09/bank-of-america-is-using-ai-to-enhance-client-experience-and-workforce-efficiency/",
+      "source": "forbes.com",
+      "published": "2026-12-09T10:56:00+00:00",
+      "summary": "Bank of America is using AI to improve client experience and workforce efficiency, with its data foundation framed as essential to understanding changing client needs. Efficiency becomes more humane when organizations also invest in the judgment, data literacy and agency people need to shape how the systems are used.",
+      "imageUrl": "",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "The bank connects AI deployment with both client experience and workforce efficiency.",
+        "Data quality and human judgment determine whether AI serves changing needs responsibly."
+      ]
+    },
+    {
+      "title": "Adobe and OpenAI Expand Their Agentic AI Partnership",
+      "url": "https://cxotoday.com/media-coverage/adobe-and-openai-advance-creativity-productivity-and-customer-experience-with-agentic-ai/",
+      "source": "cxotoday.com",
+      "published": "2026-12-10T11:27:04+00:00",
+      "summary": "Adobe is expanding its strategic partnership with OpenAI around agentic AI for creativity, productivity and personalized customer experiences. As creative work gains more automated assistance, the durable contribution is not just faster output but the human ability to set direction, make meaning and take responsibility for the result.",
+      "imageUrl": "https://cxotoday.com/wp-content/uploads/2018/08/cxo-logo.png",
+      "stages": ["Reclaim Value", "Become AI Ready"],
+      "keyPoints": [
+        "Adobe and OpenAI are extending their work on agentic AI for creative and customer-facing work.",
+        "Creative advantage depends on human direction and accountability as automation expands."
+      ]
+    },
+    {
+      "title": "A Forecast Ties AI Progress to Science and Work",
+      "url": "https://note.com/note0701525/n/nb68bec09798c?hl=en",
+      "source": "note.com",
+      "published": "2026-12-10T02:46:00+00:00",
+      "summary": "A note.com forecast uses a claimed AI-linked mathematical development to imagine how artificial intelligence could reshape science and work through 2035. Forecasts are not destiny, but they can help people and institutions move from passive anticipation to practical preparation for changing forms of contribution.",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347384216/rectangle_large_type_2_2ba7a78e94497f49a7e71151dd3c88c8.png?fit=bounds&quality=85&width=1280",
+      "stages": ["Become AI Ready", "Discover Purpose"],
+      "keyPoints": [
+        "The article projects possible AI effects on scientific work and employment through 2035.",
+        "Preparing for uncertainty is more useful than treating a technology forecast as a fixed future."
+      ]
+    },
+    {
+      "title": "New Haven Workforce Alliance Wins AI Reskilling Grant",
+      "url": "https://www.newhavenindependent.org/2026/12/04/workforce-alliance-lands-2-2m-reskilling-grant/",
+      "source": "newhavenindependent.org",
+      "published": "2026-12-04T17:35:15+00:00",
+      "summary": "Workforce Alliance received a four-year, $2.2 million federal grant to help recently laid-off workers learn to use AI in fields from back-office billing to manufacturing quality control. This is what a real transition mechanism looks like: practical training tied to livelihoods, not a vague instruction for people to adapt alone.",
+      "imageUrl": "https://www.newhavenindependent.org/wp-content/uploads/2026/12/workforce.jpg",
+      "stages": ["Relaunch Yourself", "Reclaim Value"],
+      "keyPoints": [
+        "The four-year federal grant supports AI-related retraining for recently laid-off workers.",
+        "Training spans practical applications from billing to manufacturing quality control."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
