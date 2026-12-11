@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-11-reskilling-cannot-outrun-ais-rearrangement",
+    "date": "2026-12-11",
+    "title": "Reskilling Cannot Outrun AI's Rearrangement",
+    "pattern": "Utah's new employment data, ISC2's cybersecurity layoffs finding and EY's report on the effort of checking AI agents all show work changing faster than the language used to describe it. A booming corporate-training market and Terence Tao's warning to mathematics graduate students add the harder question: can people gain real agency and judgment while the pathways into expertise are being rearranged?",
+    "stages": [
+      "Unhook Identity",
+      "Relaunch Yourself",
+      "Become AI Ready",
+      "Reclaim Value"
+    ],
+    "imageUrl": "https://s.yimg.com/lo/mysterio/api/b33bffb0fbea2313ff2e0a41f1b287a4afbd544c95708ce23ba8f40017006f15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Futah_news_dispatch_articles_862%2F8bf74220a35701bcd16787c2a35fb27d.jpg_up.jpg"
+  },
+  {
     "slug": "2026-12-10-who-carries-ais-changing-costs",
     "date": "2026-12-10",
     "title": "Who Carries AI's Changing Costs",
@@ -2232,6 +2245,99 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-11-reskilling-cannot-outrun-ais-rearrangement": {
+    "slug": "2026-12-11-reskilling-cannot-outrun-ais-rearrangement",
+    "date": "2026-12-11",
+    "title": "Reskilling Cannot Outrun AI's Rearrangement",
+    "pattern": "Utah's new employment data, ISC2's cybersecurity layoffs finding and EY's report on the effort of checking AI agents all show work changing faster than the language used to describe it. A booming corporate-training market and Terence Tao's warning to mathematics graduate students add the harder question: can people gain real agency and judgment while the pathways into expertise are being rearranged?",
+    "stages": [
+      "Unhook Identity",
+      "Relaunch Yourself",
+      "Become AI Ready",
+      "Reclaim Value"
+    ],
+    "imageUrl": "https://s.yimg.com/lo/mysterio/api/b33bffb0fbea2313ff2e0a41f1b287a4afbd544c95708ce23ba8f40017006f15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Futah_news_dispatch_articles_862%2F8bf74220a35701bcd16787c2a35fb27d.jpg_up.jpg",
+    "stories": [
+      {
+        "title": "Utah Data Finds AI Has Not Yet Caused Mass Layoffs",
+        "url": "https://www.yahoo.com/news/us/articles/ai-impacting-utah-jobs-state-120448450.html",
+        "source": "yahoo.com",
+        "published": "2026-12-10T04:04:00+00:00",
+        "summary": "New Utah state research examines how artificial intelligence is affecting jobs and, so far, does not show mass layoffs. That distinction matters: people need honest signals about changing work, not a false choice between complacency and panic, so they can separate their value from a job description that may still evolve.",
+        "imageUrl": "https://s.yimg.com/lo/mysterio/api/b33bffb0fbea2313ff2e0a41f1b287a4afbd544c95708ce23ba8f40017006f15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Futah_news_dispatch_articles_862%2F8bf74220a35701bcd16787c2a35fb27d.jpg_up.jpg",
+        "stages": [
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "Utah officials released state research on AI's effects on employment.",
+          "The current data does not show mass AI-driven layoffs."
+        ]
+      },
+      {
+        "title": "ISC2 Links AI Adoption to Cybersecurity Job Cuts",
+        "url": "https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/",
+        "source": "infosecurity-magazine.com",
+        "published": "2026-12-11T16:00:00+00:00",
+        "summary": "ISC2 found that a quarter of organizations experienced cybersecurity layoffs in the past year, with AI seen as a major contributor. Even in a field built around technical expertise, people need their judgment, trustworthiness and problem framing to remain visible as organizations redraw roles around new tools.",
+        "imageUrl": "https://assets.infosecurity-magazine.com/webpage/og/f7398f40-d107-4173-9bb2-0b76842b2383.jpg",
+        "stages": [
+          "Unhook Identity",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "ISC2 reports cybersecurity layoffs at 25% of surveyed organizations.",
+          "AI was identified as a major contributing factor in those workforce changes."
+        ]
+      },
+      {
+        "title": "Workers Report the Hidden Cost of Checking AI Agents",
+        "url": "https://cryptobriefing.com/ey-survey-workers-ai-verification-burden/",
+        "source": "cryptobriefing.com",
+        "published": "2026-12-09T17:36:51+00:00",
+        "summary": "An EY survey found 58% of workers say checking AI agents' work takes more effort than doing the task themselves. The signal is not that AI should be avoided; it is that adoption changes work toward supervision, judgment and accountability, which organizations must recognize and support.",
+        "imageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/09123640/library-ey-survey-finds-58-of-workers-say-checking-ai-agents-wor.jpg",
+        "stages": [
+          "Unhook Identity",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "EY reports 58% of workers find verifying agent output more effort than completing the work themselves.",
+          "Effective AI use requires supported human judgment and accountability."
+        ]
+      },
+      {
+        "title": "Corporate AI Training Market Signals Continuous Reskilling Demand",
+        "url": "https://markets.businessinsider.com/news-release/2026/12/09/3418470/28124/en/ai-powered-corporate-training-market-forecast-2026-2031-cloud-adoption-and-continuous-reskilling-propel-market-to-usd-18-19-billion-by-2031-nggewe",
+        "source": "markets.businessinsider.com",
+        "published": "2026-12-09T15:32:00+00:00",
+        "summary": "A market forecast projects AI-powered corporate training to grow from $6.27 billion in 2025 to $18.19 billion by 2031. Training may become more available, but people need more than content: they need pathways that connect new capability to real opportunities, contribution and livelihood.",
+        "imageUrl": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+        "stages": [
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The forecast projects the market rising from $6.27 billion in 2025 to $18.19 billion in 2031.",
+          "Continuous reskilling is becoming a central organizational response to AI adoption."
+        ]
+      },
+      {
+        "title": "Terence Tao Warns of a Harder Path for Math Graduates",
+        "url": "https://www.businessinsider.com/ai-math-grad-students-terence-tao-university-careers-2026-12",
+        "source": "businessinsider.com",
+        "published": "2026-12-11T10:11:01.296000+00:00",
+        "summary": "Mathematician Terence Tao says AI is making conditions rougher for graduate students who began their programs before the current shift. The challenge is not merely learning another tool; emerging experts need new ways to demonstrate judgment, develop a distinctive contribution and find a viable start to a career.",
+        "imageUrl": "",
+        "stages": [
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "Tao describes a changed environment for mathematics graduate students.",
+          "Early-career pathways must evolve alongside the capabilities AI makes newly accessible."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-10-who-carries-ais-changing-costs": {
     "slug": "2026-12-10-who-carries-ais-changing-costs",
     "date": "2026-12-10",
