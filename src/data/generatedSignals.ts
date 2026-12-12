@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-12-new-terms-for-ai-literacy",
+    "date": "2026-12-12",
+    "title": "New Terms for AI Literacy",
+    "pattern": "ISC2's cybersecurity workforce data, Australian guidance for graduating students and a new affordability argument all point to AI literacy becoming a condition of participation, not a niche technical skill. Berkeley's call to protect creative autonomy and VN's proposal to compensate studios when users request their styles make the companion demand clear: people need fair terms for how new capability changes careers, productivity and ownership.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Unhook Identity",
+      "Discover Purpose"
+    ],
+    "imageUrl": "https://www.law.berkeley.edu/wp-content/uploads/2026/12/merges_hao_social.jpg"
+  },
+  {
     "slug": "2026-12-11-reskilling-cannot-outrun-ais-rearrangement",
     "date": "2026-12-11",
     "title": "Reskilling Cannot Outrun AI's Rearrangement",
@@ -2245,6 +2258,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-12-new-terms-for-ai-literacy": {
+    "slug": "2026-12-12-new-terms-for-ai-literacy",
+    "date": "2026-12-12",
+    "title": "New Terms for AI Literacy",
+    "pattern": "ISC2's cybersecurity workforce data, Australian guidance for graduating students and a new affordability argument all point to AI literacy becoming a condition of participation, not a niche technical skill. Berkeley's call to protect creative autonomy and VN's proposal to compensate studios when users request their styles make the companion demand clear: people need fair terms for how new capability changes careers, productivity and ownership.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Unhook Identity",
+      "Discover Purpose"
+    ],
+    "imageUrl": "https://www.law.berkeley.edu/wp-content/uploads/2026/12/merges_hao_social.jpg",
+    "stories": [
+      {
+        "title": "Cybersecurity Workforce Holds Steady Amid Tech Layoffs",
+        "url": "https://www.ciodive.com/news/cybersecurity-workforce-holds-steady-amid-tech-layoffs/877002/",
+        "source": "ciodive.com",
+        "published": "2026-12-10T16:00:00+00:00",
+        "summary": "ISC2's Rick Gamache says AI is changing cybersecurity work without reducing the number of people needed to do it. That distinction matters for people in technical fields: AI readiness is not only tool fluency, but a clearer account of the judgment, trust and responsibility they bring as roles evolve.",
+        "imageUrl": "",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "ISC2 reports that cybersecurity employment has held steady despite broader technology layoffs.",
+          "AI is changing the work people do in cybersecurity rather than simply eliminating the need for them."
+        ]
+      },
+      {
+        "title": "Graduates Need AI Literacy Across Career Paths",
+        "url": "https://www.thechronicle.com.au/education/regions/south-australia/best-aiproof-jobs-revealed-as-south-australian-year-12-graduates-receive-sace-results/news-story/de4b74f29da2f07d3b714a1cf960d6fd",
+        "source": "thechronicle.com.au",
+        "published": "2026-12-11T02:06:00+00:00",
+        "summary": "As Australian Year 12 students receive their results, Flinders University AI and IT expert Michael Blumenstein argues that AI literacy matters regardless of the field they choose. The useful question is not which job is permanently AI-proof, but how young people can build adaptable capability without tying their identity to a single supposedly safe path.",
+        "imageUrl": "",
+        "stages": [
+          "Become AI Ready",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "The advice is aimed at students making early career decisions after receiving school results.",
+          "AI literacy is presented as a cross-field capability rather than preparation for one occupation."
+        ]
+      },
+      {
+        "title": "AI Productivity Belongs in the Affordability Debate",
+        "url": "https://www.usatoday.com/story/opinion/columnists/2026/12/10/ai-and-productivity-the-missing-pieces-in-the-affordability-debate-column/93142589007/",
+        "source": "usatoday.com",
+        "published": "2026-12-10T01:56:00+00:00",
+        "summary": "A USA Today opinion argues that AI is returning productivity to the affordability conversation. Productivity gains only become broadly meaningful when people can see how they affect prices, wages and opportunity; otherwise, a national efficiency story can feel disconnected from everyday economic agency.",
+        "imageUrl": "",
+        "stages": [
+          "Reclaim Value",
+          "Discover Purpose"
+        ],
+        "keyPoints": [
+          "The piece connects AI's economic effects to the public debate about affordability.",
+          "Productivity is framed as a missing part of how the economy explains AI's potential benefits."
+        ]
+      },
+      {
+        "title": "Berkeley Initiative Defends Creative Autonomy in the AI Era",
+        "url": "https://www.law.berkeley.edu/article/the-ai-for-human-creativity-initiative-preserving-creative-autonomy-in-an-era-of-super-efficient-machines/",
+        "source": "law.berkeley.edu",
+        "published": "2026-12-07T14:44:00+00:00",
+        "summary": "Berkeley Law lecturer Yuan Hao examines how AI can strengthen or undermine human creativity and why intellectual-property law must adapt. Creative people need more than fast tools: they need agency over the work, style and relationships through which their contribution remains recognizably their own.",
+        "imageUrl": "https://www.law.berkeley.edu/wp-content/uploads/2026/12/merges_hao_social.jpg",
+        "stages": [
+          "Reclaim Value",
+          "Discover Purpose"
+        ],
+        "keyPoints": [
+          "The AI for Human Creativity Initiative focuses on preserving creative autonomy.",
+          "The article identifies intellectual-property law as a key site for adapting to AI-driven creative change."
+        ]
+      },
+      {
+        "title": "VN Invites Studios to Set Terms for Style Requests",
+        "url": "https://www.tmcnet.com/usubmit/2026/12/09/10493792.htm",
+        "source": "tmcnet.com",
+        "published": "2026-12-08T16:01:00+00:00",
+        "summary": "VN has launched a payments initiative for studios whose creative styles are requested by users, inviting them to set the terms. The proposal puts a practical question in view: when AI systems turn a creator's recognizable work into a requested capability, value and consent need a visible place in the exchange.",
+        "imageUrl": "https://mmx.prnewswire.com/media/MS2014665/ARCOS-LABS-CO-VN-Logo.jpg?id=OA3121805",
+        "stages": [
+          "Reclaim Value",
+          "Discover Purpose"
+        ],
+        "keyPoints": [
+          "The initiative concerns studios whose creative styles are specifically requested by users.",
+          "Studios are invited to establish the terms for participation and payment."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-11-reskilling-cannot-outrun-ais-rearrangement": {
     "slug": "2026-12-11-reskilling-cannot-outrun-ais-rearrangement",
     "date": "2026-12-11",
