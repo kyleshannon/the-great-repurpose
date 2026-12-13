@@ -1,0 +1,95 @@
+{
+  "slug": "2026-12-13-agency-needs-an-operating-model",
+  "date": "2026-12-13",
+  "title": "Agency Needs an Operating Model",
+  "pattern": "A push to bring AI into blue-collar work, warnings about uncontrolled agent sprawl, a production test of 26 agents and new team-chat products all describe the same shift: AI is moving from individual experimentation into shared operations. The trust argument completes the picture: as systems take on more work, people need clear authority, visible accountability and a human reason to rely on the result.",
+  "stages": [
+    "Become AI Ready",
+    "Reclaim Value",
+    "Unhook Identity"
+  ],
+  "imageUrl": "https://www.unite.ai/wp-content/uploads/2026/12/8511c545-b3f9-4a09-b27c-5863deaef5ee.png",
+  "stories": [
+    {
+      "title": "AI Founders Look for Growth With Blue-Collar Workers",
+      "url": "https://www.forbes.com/sites/christinedare-bryan/2026/12/11/where-are-ai-founders-finding-growth-in-blue-collar-workers/",
+      "source": "forbes.com",
+      "published": "2026-12-10T21:01:00+00:00",
+      "summary": "Forbes reports that AI founders are finding opportunity beyond the familiar white-collar technology market, with blue-collar workers becoming an important audience. That expansion makes AI readiness a workplace-design question, not a status marker for desk jobs: people need practical agency over how new tools enter the work they already know.",
+      "imageUrl": "",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "The article identifies blue-collar workers as an emerging growth market for AI founders.",
+        "It challenges the assumption that AI opportunity belongs only to white-collar knowledge work."
+      ]
+    },
+    {
+      "title": "AI Agent Growth Raises a Control Question",
+      "url": "https://www.forbes.com/sites/bernardmarr/2026/12/09/ai-agents-are-multiplying-is-your-business-losing-control/",
+      "source": "forbes.com",
+      "published": "2026-12-08T22:30:00+00:00",
+      "summary": "Bernard Marr frames the rapid multiplication of AI agents as a management problem as much as a technology opportunity. Organizations need to decide who can deploy agents, what work they may touch and how outcomes are reviewed; otherwise, claimed efficiency can leave people with less clarity, less trust and less real control.",
+      "imageUrl": "",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "The article warns that AI agents are proliferating faster than many businesses can manage them.",
+        "It positions governance as necessary for turning agent investment into useful results."
+      ]
+    },
+    {
+      "title": "A Live Test of 26 AI Agents Exposes Production Risks",
+      "url": "https://www.unite.ai/running-26-ai-agents-in-production/",
+      "source": "unite.ai",
+      "published": "2026-12-11T14:01:08+00:00",
+      "summary": "A Unite.AI account of putting 26 agents to work on a live website finds that the difficult part began after individual tasks completed, when runs collided with earlier work. The lesson is concrete: human judgment increasingly lives in setting boundaries, observing systems over time and taking responsibility for the interactions no single agent can see.",
+      "imageUrl": "https://www.unite.ai/wp-content/uploads/2026/12/8511c545-b3f9-4a09-b27c-5863deaef5ee.png",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "The test placed 26 AI agents on a live website rather than a contained demonstration.",
+        "Problems emerged when separate runs began colliding with work already in production."
+      ]
+    },
+    {
+      "title": "Team Chat Becomes a Shared Workspace for AI Agents",
+      "url": "https://www.tmcnet.com/topics/articles/2026/12/09/464543-7-best-ai-agents-business-where-team-ai.htm",
+      "source": "tmcnet.com",
+      "published": "2026-12-08T16:01:00+00:00",
+      "summary": "TMCnet describes business tools that place teams and AI agents together in shared chat, with agents carrying context, posting updates and acting in company systems. The promise is not simply more automated activity; it is more legible collaboration, where people can see what an agent is doing and retain a meaningful role in directing the work.",
+      "imageUrl": "https://images.tmcnet.com/tmc/misc/articles/image/2026-dec/0161311194-AdobeStock_302394870-chatbot-customer-service-agent-representative-experience-self-service-supersize.jpeg",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "The article surveys AI agents designed to work alongside teams in chat.",
+        "These tools emphasize shared context, updates and action inside company systems."
+      ]
+    },
+    {
+      "title": "Trust Remains AI's Hardest Human Requirement",
+      "url": "https://www.inc.com/heather-wilde/ai-is-becoming-more-powerful-but-theres-one-thing-it-still-cant-buy-trust/91450420",
+      "source": "inc.com",
+      "published": "2026-12-12T06:01:00+00:00",
+      "summary": "Inc. argues that greater AI capability does not purchase trust, which still depends on transparency, accountability and human oversight. That is the standard beneath every agent rollout: people do not need to pretend machines are flawless, but they do need to know who is answerable, what is visible and when human judgment takes the lead.",
+      "imageUrl": "",
+      "stages": [
+        "Reclaim Value",
+        "Unhook Identity"
+      ],
+      "keyPoints": [
+        "The article identifies transparency, accountability and human oversight as foundations for trust in AI.",
+        "It argues that technical power alone cannot create the confidence needed for adoption."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
