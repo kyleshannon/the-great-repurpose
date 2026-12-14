@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-14-capability-without-security-is-not-readiness",
+    "date": "2026-12-14",
+    "title": "Capability Without Security Is Not Readiness",
+    "pattern": "Schneider Electric's workforce blueprint and a warning about a widening skills gap both frame AI readiness as a practical, ongoing responsibility, not a technology purchase. Erik Brynjolfsson's job-market discussion, Workday's discrimination case and Jonathan Haidt's question about love, work and purpose expose the stakes around that preparation: people need usable capability, fair systems and a reason to believe that a more automated future still has room for dignity and belonging.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Unhook Identity",
+      "Discover Purpose"
+    ],
+    "imageUrl": "https://asset.peoplematters.in/images/bb51bce6-78f0-4418-818d-1a3260e37f0b.png"
+  },
+  {
     "slug": "2026-12-13-agency-needs-an-operating-model",
     "date": "2026-12-13",
     "title": "Agency Needs an Operating Model",
@@ -2270,6 +2283,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-14-capability-without-security-is-not-readiness": {
+    "slug": "2026-12-14-capability-without-security-is-not-readiness",
+    "date": "2026-12-14",
+    "title": "Capability Without Security Is Not Readiness",
+    "pattern": "Schneider Electric's workforce blueprint and a warning about a widening skills gap both frame AI readiness as a practical, ongoing responsibility, not a technology purchase. Erik Brynjolfsson's job-market discussion, Workday's discrimination case and Jonathan Haidt's question about love, work and purpose expose the stakes around that preparation: people need usable capability, fair systems and a reason to believe that a more automated future still has room for dignity and belonging.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Unhook Identity",
+      "Discover Purpose"
+    ],
+    "imageUrl": "https://asset.peoplematters.in/images/bb51bce6-78f0-4418-818d-1a3260e37f0b.png",
+    "stories": [
+      {
+        "title": "Schneider Electric Outlines an AI-Ready Workforce",
+        "url": "https://www.peoplematters.in/article/ai-and-emerging-tech/what-does-an-ai-ready-workforce-actually-look-like-schneider-electric-has-a-blueprint-53911",
+        "source": "peoplematters.in",
+        "published": "2026-12-13T16:00:00+00:00",
+        "summary": "Schneider Electric's Niharika Mohan describes a workforce approach built around AI upskilling, skills-first hiring, internal mobility and early-career development. The useful signal is that readiness is not a course people take once; it is an organizational commitment to helping people keep building capability and move toward changed work.",
+        "imageUrl": "https://asset.peoplematters.in/images/bb51bce6-78f0-4418-818d-1a3260e37f0b.png",
+        "stages": [
+          "Become AI Ready",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The blueprint combines upskilling, skills-first hiring, internal mobility and early-career development.",
+          "It treats workforce readiness as a system for career movement, not just a technical training program."
+        ]
+      },
+      {
+        "title": "How Employees Use AI Will Shape Work",
+        "url": "https://www.itweb.co.za/article/the-future-of-work-will-not-be-defined-by-ai-but-by-how-employees-use-it/nWJad7bNKWa7bjO1",
+        "source": "itweb.co.za",
+        "published": "2026-12-14T06:31:00+00:00",
+        "summary": "Catherine de Klerk argues that the central risk is a widening skills gap rather than job loss alone. That shifts the question from whether AI arrives to whether employees have the practice, support and confidence to use it in ways that extend rather than diminish their value.",
+        "imageUrl": "https://www.itweb.co.za/static/pictures/2026/09/Catherine-De-Klerk-21Sept2026-AI-enhanced.jpg",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "The article identifies unequal AI skills as a greater workforce risk than simple job-loss forecasts.",
+          "It centers employee use of AI, not the technology alone, as the variable shaping outcomes."
+        ]
+      },
+      {
+        "title": "AI's Job-Market Effects Are Already Here",
+        "url": "https://www.yahoo.com/news/videos/ai-already-killing-jobs-gzero-142521338.html",
+        "source": "yahoo.com",
+        "published": "2026-12-12T06:25:00+00:00",
+        "summary": "Stanford's Erik Brynjolfsson joins GZERO World to examine how AI is already changing the job market and who may benefit or be left behind. The question is not abstract: a fair transition requires people to see where work is changing and to have credible ways to build a future within it.",
+        "imageUrl": "",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The discussion focuses on AI's current effects on jobs rather than a distant forecast.",
+          "It asks who gains from the transition and who risks being excluded from its benefits."
+        ]
+      },
+      {
+        "title": "AI Raises Questions About Work and Purpose",
+        "url": "https://www.movieguide.org/news-articles/will-ai-crowd-out-love-work-and-purpose-expert-warns.html",
+        "source": "movieguide.org",
+        "published": "2026-12-07T16:00:00+00:00",
+        "summary": "Social psychologist Jonathan Haidt worries that easier, more automated life could crowd out the relationships, work and purpose that make life meaningful. The warning is a reminder that adapting to AI includes protecting the human practices through which people contribute, connect and find direction.",
+        "imageUrl": "",
+        "stages": [
+          "Discover Purpose",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "The piece asks whether greater AI convenience could displace sources of love, work and purpose.",
+          "It makes meaning a design question alongside efficiency and capability."
+        ]
+      },
+      {
+        "title": "Workday's Lawsuit Puts AI Hiring Under Scrutiny",
+        "url": "https://www.inc.com/netta-jenkins/workdays-ai-discrimination-lawsuit-should-have-every-chro-asking-questions/91448756",
+        "source": "inc.com",
+        "published": "2026-12-09T06:00:00+00:00",
+        "summary": "Workday's AI discrimination lawsuit is prompting CHROs to examine how hiring technology is understood, evaluated and governed. Hands-on AI literacy matters here because fair systems require people who can question automated choices rather than treating them as neutral or inevitable.",
+        "imageUrl": "",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "The lawsuit raises governance and discrimination questions around AI-enabled hiring technology.",
+          "The article calls for CHROs to build practical AI literacy so they can evaluate the systems they use."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-13-agency-needs-an-operating-model": {
     "slug": "2026-12-13-agency-needs-an-operating-model",
     "date": "2026-12-13",

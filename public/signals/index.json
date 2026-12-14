@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-14-capability-without-security-is-not-readiness",
+    "date": "2026-12-14",
+    "title": "Capability Without Security Is Not Readiness",
+    "pattern": "Schneider Electric's workforce blueprint and a warning about a widening skills gap both frame AI readiness as a practical, ongoing responsibility, not a technology purchase. Erik Brynjolfsson's job-market discussion, Workday's discrimination case and Jonathan Haidt's question about love, work and purpose expose the stakes around that preparation: people need usable capability, fair systems and a reason to believe that a more automated future still has room for dignity and belonging.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Unhook Identity",
+      "Discover Purpose"
+    ],
+    "imageUrl": "https://asset.peoplematters.in/images/bb51bce6-78f0-4418-818d-1a3260e37f0b.png"
+  },
+  {
     "slug": "2026-12-13-agency-needs-an-operating-model",
     "date": "2026-12-13",
     "title": "Agency Needs an Operating Model",
