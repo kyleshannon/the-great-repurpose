@@ -1,0 +1,81 @@
+{
+  "slug": "2026-12-15-readiness-becomes-a-leadership-obligation",
+  "date": "2026-12-15",
+  "title": "Readiness Becomes a Leadership Obligation",
+  "pattern": "CPA Australia sees finance work in Asia-Pacific moving toward hybrid skills and stronger governance, while a new warning about the AI skills gap puts responsibility for workforce readiness on leaders. The Firstpost overview of exposed professions, TechCrunch's case for human enterprise AI and Forbes' returnship guidance reveal the shared tension: people cannot be expected to navigate changing work alone; organizations must create credible ways to learn, return and contribute.",
+  "stages": [
+    "Unhook Identity",
+    "Reclaim Value",
+    "Become AI Ready",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://media.telanganatoday.com/wp-content/uploads/2026/12/Accounting-AI.jpg",
+  "stories": [
+    {
+      "title": "Finance Work Shifts Toward Hybrid AI Skills",
+      "url": "https://telanganatoday.com/cpa-australia-report-finds-ai-led-redesign-of-accounting-and-finance-work-in-apac-demand-for-high-value-roles-may-grow-as-indias-gcc-ecosystem-widens",
+      "source": "telanganatoday.com",
+      "published": "2026-12-15T10:17:40+00:00",
+      "summary": "CPA Australia finds AI use widespread but not yet deeply embedded across Asia-Pacific finance work. As India's GCC sector expands, the report points to demand for people who can combine finance expertise with digital fluency, governance and redesigned ways of working.",
+      "imageUrl": "https://media.telanganatoday.com/wp-content/uploads/2026/12/Accounting-AI.jpg",
+      "stages": ["Reclaim Value", "Become AI Ready"],
+      "keyPoints": [
+        "Most finance professionals are gaining efficiency from AI before seeing a wholesale change in their roles.",
+        "The report links future opportunity to hybrid skills, governance and intentional work redesign."
+      ]
+    },
+    {
+      "title": "AI Exposure Is Reaching More Professions",
+      "url": "https://www.firstpost.com/explainers/ai-vs-jobs-which-professions-are-most-at-risk-of-being-replaced-14066881.html",
+      "source": "firstpost.com",
+      "published": "2026-12-15T03:33:00+00:00",
+      "summary": "Firstpost surveys how AI is pressuring occupations from accounting and administration to journalism, design and programming. The useful question is not simply which title is at risk, but how people can recognize their durable contribution as the execution inside those titles changes.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity", "Relaunch Yourself"],
+      "keyPoints": [
+        "The overview identifies exposure across both knowledge and creative occupations.",
+        "It makes career transition a practical concern for people whose work is being reconfigured now."
+      ]
+    },
+    {
+      "title": "Enterprise AI Still Depends on Human Judgment",
+      "url": "https://techcrunch.com/contributor-content/the-future-of-enterprise-ai-isnt-artificial-its-human/",
+      "source": "techcrunch.com",
+      "published": "2026-12-14T10:46:00+00:00",
+      "summary": "TechCrunch argues that enterprise AI can analyze, automate and predict, but organizations still depend on people who can think in systems, adapt, reflect and work with others. As automation expands, those capacities become operating requirements rather than soft extras.",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Mckay.png?resize=1200,1200",
+      "stages": ["Reclaim Value", "Become AI Ready"],
+      "keyPoints": [
+        "The piece centers the humans responsible for operating increasingly capable systems.",
+        "It names systems thinking, adaptability, metacognition and emotional intelligence as consequential capabilities."
+      ]
+    },
+    {
+      "title": "Returnships Need New AI-Era Onramps",
+      "url": "https://www.forbes.com/councils/forbeshumanresourcescouncil/2026/12/14/17-tips-for-designing-returnships-in-an-ai-driven-market/",
+      "source": "forbes.com",
+      "published": "2026-12-14T06:15:00+00:00",
+      "summary": "Forbes' returnship guidance argues that rapid skills change makes many workers returners, not only those returning after a career break. That framing asks employers to make reentry more realistic: people need supported ways to refresh capability and reconnect their experience to changed work.",
+      "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6b1ff05ea87a4790df3d61f0/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "stages": ["Relaunch Yourself", "Unhook Identity"],
+      "keyPoints": [
+        "The article treats fast-changing skills as a shared condition across the workforce.",
+        "Returnships can create a structured bridge between prior experience and current capability."
+      ]
+    },
+    {
+      "title": "The AI Skills Gap Is a Leadership Test",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-skills-gap-becoming-leadership-110000083.html",
+      "source": "finance.yahoo.com",
+      "published": "2026-12-15T03:00:00+00:00",
+      "summary": "A Finance Yahoo report frames the AI skills gap as a failure of leadership around workforce development, skills assessment and accountability. Investment without a plan for people leaves readiness uneven; leadership has to make learning, support and responsibility part of the deployment itself.",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/bf38a85c6c24704541a8f3ce49e47c47020f840317c988448998a5241a64aade/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F775472f06bd6d8cf32a2aa8419f67991.jpg_up.jpg",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "The report connects accelerating AI investment to gaps in workforce development and skills assessment.",
+        "It makes leaders accountable for whether employees are prepared to participate in the transition."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
