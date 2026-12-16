@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-16-readiness-is-a-shared-discipline",
+  "date": "2026-12-16",
+  "title": "Readiness Is a Shared Discipline",
+  "pattern": "Cisco's work on hidden failures in agent teams and eWeek's guidance on changing agent rules after launch show that capable systems still need people who can align intent, review decisions and change course responsibly. Valoir's workforce-skills finding, Imperial Lifelong Learning's AI education partnership and the World Bank's evidence on worker exposure in Poland extend the same challenge beyond technology: readiness depends on institutions building practical learning, governance and support together.",
+  "stages": [
+    "Become AI Ready",
+    "Reclaim Value",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://cdn.eweek.com/photo-1775163024488-e88e4a71179f-3501531f1769331b.jpg",
+  "stories": [
+    {
+      "title": "Why Capable AI Agent Teams Still Fail",
+      "url": "https://www.forbes.com/sites/outshift-by-cisco/2026/12/15/why-every-ai-agent-can-do-its-job-and-the-team-still-fails/",
+      "source": "forbes.com",
+      "published": "2026-12-15T06:01:00+00:00",
+      "summary": "Cisco's Outshift identifies 19 cognitive failure modes that can emerge even when individual AI agents perform their assigned jobs. Its focus on detecting missteps, aligning intent and improving decisions makes a useful point for people: coordination and judgment become more valuable as systems grow more capable.",
+      "imageUrl": "",
+      "stages": ["Reclaim Value", "Become AI Ready"],
+      "keyPoints": [
+        "Agent-team failures can arise from hidden coordination and reasoning problems, not just weak individual outputs.",
+        "Protocols for alignment and review make human judgment part of the operating model."
+      ]
+    },
+    {
+      "title": "AI Skills Need a Workforce Foundation",
+      "url": "https://markets.businessinsider.com/news-release/2026/12/14/3420582/0/en/only-9-percent-of-organizations-have-the-foundation-to-optimize-workforce-skills-in-ai-era-says-new-research-from-valoir-irl8eq",
+      "source": "markets.businessinsider.com",
+      "published": "2026-12-14T12:00:00+00:00",
+      "summary": "Valoir reports that only 9 percent of organizations have the foundation to optimize workforce skills for the AI era. The finding shifts the conversation from buying tools to understanding capability: employers need a credible view of skills and a shared plan for building them at scale.",
+      "imageUrl": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+      "stages": ["Become AI Ready", "Relaunch Yourself"],
+      "keyPoints": [
+        "The research connects AI transformation to workforce-skills visibility and coordination between HR and finance.",
+        "A skills foundation is an organizational responsibility, not an individual catch-up exercise."
+      ]
+    },
+    {
+      "title": "AI Agent Rules Require Ongoing Review",
+      "url": "https://www.eweek.com/news/ai-agent-rules-after-launch/",
+      "source": "eweek.com",
+      "published": "2026-12-16T11:45:24.881000+00:00",
+      "summary": "eWeek outlines how teams can update AI-agent rules after launch by reviewing approval queues and audit logs, then testing changes before they reach live payments. The lesson is broader than compliance: human responsibility continues after deployment, especially when systems begin acting in consequential workflows.",
+      "imageUrl": "https://cdn.eweek.com/photo-1775163024488-e88e4a71179f-3501531f1769331b.jpg",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": [
+        "Rule changes should be informed by approvals and audit evidence rather than improvised in production.",
+        "Testing before live deployment preserves human accountability as agent authority expands."
+      ]
+    },
+    {
+      "title": "Imperial and Trumptech Expand AI Learning",
+      "url": "https://www.tmcnet.com/usubmit/2026/12/16/10496770.htm",
+      "source": "tmcnet.com",
+      "published": "2026-12-15T16:00:00+00:00",
+      "summary": "Imperial Lifelong Learning and Trumptech are expanding their education collaboration to support AI education and talent development in Hong Kong. The partnership reflects a practical truth of the transition: durable access to learning has to be built through institutions, not left to individual improvisation.",
+      "imageUrl": "https://mmx.prnewswire.com/media/MS2054899/20261215225701EST_image_1.jpg?id=OA3133842",
+      "stages": ["Become AI Ready", "Relaunch Yourself"],
+      "keyPoints": [
+        "The collaboration joins lifelong learning with regional AI talent development.",
+        "It treats education as infrastructure for participation in changing work."
+      ]
+    },
+    {
+      "title": "AI Exposure Meets Barriers to Transition",
+      "url": "https://openknowledge.worldbank.org/entities/publication/133fa376-d5b7-4c18-8fd4-3b0c76b4ba63",
+      "source": "openknowledge.worldbank.org",
+      "published": "2026-12-13T16:00:00+00:00",
+      "summary": "A World Bank paper examines how workers in Poland are exposed to AI relative to other countries and what barriers can limit adaptation. It reminds us that exposure alone does not determine an outcome; people need pathways, support and agency to turn a changing labor market into renewed possibility.",
+      "imageUrl": "",
+      "stages": ["Relaunch Yourself", "Reclaim Value"],
+      "keyPoints": [
+        "The paper connects AI exposure with the real constraints workers face when adapting.",
+        "Transition policy must account for access and opportunity, not only technological capability."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}

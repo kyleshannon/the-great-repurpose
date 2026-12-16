@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-16-readiness-is-a-shared-discipline",
+    "date": "2026-12-16",
+    "title": "Readiness Is a Shared Discipline",
+    "pattern": "Cisco's work on hidden failures in agent teams and eWeek's guidance on changing agent rules after launch show that capable systems still need people who can align intent, review decisions and change course responsibly. Valoir's workforce-skills finding, Imperial Lifelong Learning's AI education partnership and the World Bank's evidence on worker exposure in Poland extend the same challenge beyond technology: readiness depends on institutions building practical learning, governance and support together.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://cdn.eweek.com/photo-1775163024488-e88e4a71179f-3501531f1769331b.jpg"
+  },
+  {
     "slug": "2026-12-15-readiness-becomes-a-leadership-obligation",
     "date": "2026-12-15",
     "title": "Readiness Becomes a Leadership Obligation",
