@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-17-work-needs-human-terms",
+    "date": "2026-12-17",
+    "title": "Work Needs Human Terms",
+    "pattern": "Forbes maps new AI careers while Nigeria confronts the immediate question of whether automation will create opportunity or displace workers. Adobe's creative opt-outs, WBCSD's inclusion case and Forbes' process lens make the deeper tension clear: capability alone is not a future of work strategy. People need fair choices about authorship, access and where human judgment remains responsible for the work.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Relaunch Yourself",
+      "Unhook Identity"
+    ],
+    "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/17/thumb/fitandfill/1200X628/1797507162-3312.png"
+  },
+  {
     "slug": "2026-12-16-readiness-is-a-shared-discipline",
     "date": "2026-12-16",
     "title": "Readiness Is a Shared Discipline",
@@ -2308,6 +2321,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-17-work-needs-human-terms": {
+    "slug": "2026-12-17-work-needs-human-terms",
+    "date": "2026-12-17",
+    "title": "Work Needs Human Terms",
+    "pattern": "Forbes maps new AI careers while Nigeria confronts the immediate question of whether automation will create opportunity or displace workers. Adobe's creative opt-outs, WBCSD's inclusion case and Forbes' process lens make the deeper tension clear: capability alone is not a future of work strategy. People need fair choices about authorship, access and where human judgment remains responsible for the work.",
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Relaunch Yourself",
+      "Unhook Identity"
+    ],
+    "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/17/thumb/fitandfill/1200X628/1797507162-3312.png",
+    "stories": [
+      {
+        "title": "Nine AI Careers Taking Shape for 2027",
+        "url": "https://www.forbes.com/sites/bernardmarr/2026/12/14/9-ai-jobs-that-could-define-the-future-of-work-in-2027/",
+        "source": "forbes.com",
+        "published": "2026-12-13T21:01:00+00:00",
+        "summary": "Forbes identifies emerging AI roles spanning agent management, model training and AI ethics. The useful signal is not a fixed list of replacement jobs; it is that work increasingly rewards people who can shape, supervise and responsibly apply intelligent systems.",
+        "imageUrl": "",
+        "stages": [
+          "Relaunch Yourself",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "The roles described range from operating AI agents to training systems and overseeing ethics.",
+          "Career preparation increasingly includes judgment about how AI is used, not just technical familiarity."
+        ]
+      },
+      {
+        "title": "Nigeria Weighs AI Jobs Against Worker Displacement",
+        "url": "https://bizwatchnigeria.ng/the-ai-revolution-in-nigeria-will-artificial-intelligence-create-jobs-or-replace-workers/",
+        "source": "bizwatchnigeria.ng",
+        "published": "2026-12-17T12:11:41+00:00",
+        "summary": "BizWatch Nigeria examines how AI is changing business, communication and access to information while raising concerns about workers whose roles may be reshaped or lost. Its central question is one every economy faces: whether new capability becomes a broadly shared pathway or another source of exclusion.",
+        "imageUrl": "https://bizwatchnigeria.ng/wp-content/uploads/2026/11/AIii_1784826191.webp",
+        "stages": [
+          "Relaunch Yourself",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "AI is already altering how people work and businesses operate in Nigeria.",
+          "The value of adoption depends on whether people can move into credible new opportunities."
+        ]
+      },
+      {
+        "title": "Creative Work Draws New Boundaries Around AI",
+        "url": "https://www.business-standard.com/technology/tech-news/from-ai-adoption-to-opt-outs-why-companies-rethink-ai-use-in-creative-work-126121700856_1.html",
+        "source": "business-standard.com",
+        "published": "2026-12-17T11:33:22+00:00",
+        "summary": "Business Standard reports on Adobe's option to disable generative AI tools and music platforms' restrictions on AI-generated tracks. The changes show that creative industries are not simply accepting automation; they are setting terms around authenticity, copyright and creators' livelihoods.",
+        "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/17/thumb/fitandfill/1200X628/1797507162-3312.png",
+        "stages": [
+          "Reclaim Value",
+          "Unhook Identity"
+        ],
+        "keyPoints": [
+          "Opt-outs and platform limits make user choice part of AI adoption in creative work.",
+          "Authenticity, copyright and creator income are practical questions of who captures value."
+        ]
+      },
+      {
+        "title": "AI Inclusion Requires Intentional Business Design",
+        "url": "https://www.wbcsd.org/news/digital-and-ai-inclusion-why-businesses-must-act-to-design-for-inclusion/",
+        "source": "wbcsd.org",
+        "published": "2026-12-16T11:29:53+00:00",
+        "summary": "The World Business Council for Sustainable Development argues that digital and AI transformation can deepen existing inequality unless companies design for inclusion. That frames readiness as a collective obligation: access, skills and participation must be built into the change rather than offered after the fact.",
+        "imageUrl": "https://www.wbcsd.org/wp-content/uploads/2026/12/Digital-and-AI-inclusion-Why-businesses-must-act-to-design-for-inclusion.webp",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "AI and digital change can reinforce inequality when inclusion is not designed into implementation.",
+          "Businesses can treat access and participation as part of transformation rather than a side project."
+        ]
+      },
+      {
+        "title": "AI Makes Process Thinking a Human Advantage",
+        "url": "https://www.forbes.com/sites/shubhi-rao/2026/12/17/everything-at-work-is-a-process/",
+        "source": "forbes.com",
+        "published": "2026-12-16T20:59:00+00:00",
+        "summary": "Forbes argues that as AI agents take on more work, people need to map processes, identify bottlenecks and decide where checks belong. That is a practical form of agency: human value moves toward designing the workflow and retaining responsibility for consequential decisions.",
+        "imageUrl": "",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "Process maps help teams see risks, handoffs and bottlenecks as agents take on tasks.",
+          "Human judgment remains essential in deciding where review and accountability belong."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-16-readiness-is-a-shared-discipline": {
     "slug": "2026-12-16-readiness-is-a-shared-discipline",
     "date": "2026-12-16",
