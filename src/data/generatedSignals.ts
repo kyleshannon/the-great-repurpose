@@ -3,6 +3,18 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-18-career-starts-need-human-infrastructure",
+    "date": "2026-12-18",
+    "title": "Career Starts Need Human Infrastructure",
+    "pattern": "Goldman Sachs' uneven layoff signal, White House claims about new openings, and two stories about graduates all point to the same gap: job-market headlines do not provide a pathway into changing work. Western Governors University and career advisers are asking young people to build adaptability and relationships, while Forbes argues that organizations must practice stopping AI agents before expanding their access. The transition needs institutions that teach judgment, create credible entry points, and keep people responsible for the systems reshaping their prospects.",
+    "stages": [
+      "Unhook Identity",
+      "Relaunch Yourself",
+      "Become AI Ready"
+    ],
+    "imageUrl": "https://goodmenproject.com/wp-content/uploads/2026/12/job-search-graduate-meets-potential-employer-istock-gm2160858505.jpg"
+  },
+  {
     "slug": "2026-12-17-work-needs-human-terms",
     "date": "2026-12-17",
     "title": "Work Needs Human Terms",
@@ -2321,6 +2333,100 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-18-career-starts-need-human-infrastructure": {
+    "slug": "2026-12-18-career-starts-need-human-infrastructure",
+    "date": "2026-12-18",
+    "title": "Career Starts Need Human Infrastructure",
+    "pattern": "Goldman Sachs' uneven layoff signal, White House claims about new openings, and two stories about graduates all point to the same gap: job-market headlines do not provide a pathway into changing work. Western Governors University and career advisers are asking young people to build adaptability and relationships, while Forbes argues that organizations must practice stopping AI agents before expanding their access. The transition needs institutions that teach judgment, create credible entry points, and keep people responsible for the systems reshaping their prospects.",
+    "stages": [
+      "Unhook Identity",
+      "Relaunch Yourself",
+      "Become AI Ready"
+    ],
+    "imageUrl": "https://goodmenproject.com/wp-content/uploads/2026/12/job-search-graduate-meets-potential-employer-istock-gm2160858505.jpg",
+    "stories": [
+      {
+        "title": "What AI Layoff Headlines Can Miss",
+        "url": "https://www.businessinsider.com/goldman-sachs-ai-layoffs-job-market-impact-economy-tech-2026-12",
+        "source": "businessinsider.com",
+        "published": "2026-12-18T10:25:01.280000+00:00",
+        "summary": "Goldman Sachs distinguishes industries where AI augments workers from those where it substitutes for them, complicating any simple reading of layoffs. For people whose role is shifting, the human task is to identify value beyond the job label and find a next move before the explanation catches up.",
+        "imageUrl": "",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "AI's labor effects differ between augmentation and substitution.",
+          "A layoff headline does not by itself explain which human capabilities remain valuable."
+        ]
+      },
+      {
+        "title": "AI Is Reshaping the College-to-Career Path",
+        "url": "https://markets.businessinsider.com/news-release/2026/12/17/3423914/0/en/rethinking-the-path-from-college-to-career-how-ai-is-reshaping-degrees-hiring-and-the-first-job-vj8g3p",
+        "source": "markets.businessinsider.com",
+        "published": "2026-12-17T16:57:00+00:00",
+        "summary": "Western Governors University describes students adapting degrees, hiring expectations, and their first job search to an AI-shaped workplace. The real need is not simply more tool exposure; it is a visible route for turning learning into judgment, contribution, and an employable direction.",
+        "imageUrl": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "College-to-career pathways are being reshaped alongside the workplace.",
+          "Graduates need ways to translate learning into visible human value."
+        ]
+      },
+      {
+        "title": "White House Data Ties AI Investment to New Openings",
+        "url": "https://www.financialexpress.com/jobs-career/is-ai-taking-jobs-early-white-house-data-points-to-3-7-million-new-openings-4414143/",
+        "source": "financialexpress.com",
+        "published": "2026-12-18T04:27:00+00:00",
+        "summary": "Early White House data links AI infrastructure investment to 3.7 million U.S. job openings since 2023 and highlights a new effort to study worker effects. New openings matter, but the transition question remains whether people can see a credible path from a disrupted role into those opportunities.",
+        "imageUrl": "https://images.financialexpressdigital.com/2026/12/Artificial-Intelligence-funding_20261210153949_20261213182038_20261217131834.jpg",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The reported data connects AI infrastructure with 3.7 million job openings.",
+          "Worker-impact research must be paired with practical routes into emerging roles."
+        ]
+      },
+      {
+        "title": "Run a Stop Drill Before Expanding AI Agent Access",
+        "url": "https://www.forbes.com/councils/forbestechcouncil/2026/12/18/before-you-give-an-ai-agent-more-access-run-a-stop-drill/",
+        "source": "forbes.com",
+        "published": "2026-12-18T04:14:00+00:00",
+        "summary": "Forbes makes the case for rehearsing how to stop an AI agent before giving it broader access. That turns AI readiness into a human practice of setting limits, supervising consequences, and retaining accountable judgment instead of treating control as a technical afterthought.",
+        "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6ae11121e869a1b5bb3d04fa/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+        "stages": [
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "Safeguards do not decide how much authority an agent should receive.",
+          "Stop drills make human oversight concrete before systems gain more access."
+        ]
+      },
+      {
+        "title": "Job Seekers Need Relationships Alongside AI Skills",
+        "url": "https://goodmenproject.com/featured-content/3-tips-for-landing-a-job-after-college-in-the-age-of-ai/",
+        "source": "goodmenproject.com",
+        "published": "2026-12-17T11:00:22+00:00",
+        "summary": "Career advisers urge new graduates to pair adaptability with human connection as AI changes recruiting and early-career work. The advice matters because a first job is not just a skills match; it is an entry point where relationships, trust, and initiative make capability legible.",
+        "imageUrl": "https://goodmenproject.com/wp-content/uploads/2026/12/job-search-graduate-meets-potential-employer-istock-gm2160858505.jpg",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "AI-era job searching still depends on human relationships.",
+          "Adaptability becomes more useful when candidates can show where they contribute."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-17-work-needs-human-terms": {
     "slug": "2026-12-17-work-needs-human-terms",
     "date": "2026-12-17",
