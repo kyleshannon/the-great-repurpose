@@ -1,0 +1,61 @@
+{
+  "slug": "2026-12-19-ai-restructuring-needs-human-infrastructure",
+  "date": "2026-12-19",
+  "title": "AI Restructuring Needs Human Infrastructure",
+  "pattern": "The World Economic Forum skills picture, layoff reports involving IBM and Qualcomm, and a warning about exposed roles all describe organizations treating AI investment and workforce redesign as the same move. Meanwhile, HR leaders are being asked to manage employee-built agents and thinner management layers. The human test is whether companies build practical ways for people to learn, exercise judgment, and move into altered work—or leave them to absorb a restructuring they did not design.",
+  "stages": ["Unhook Identity", "Become AI Ready", "Reclaim Value"],
+  "imageUrl": "https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/19/ibm-costa-rica-job-cuts-2026-12-19-14-39-15.png",
+  "stories": [
+    {
+      "title": "The Skills That Matter Beyond Technical Fluency",
+      "url": "https://www.forbes.com/sites/joemckendrick/2026/12/17/skills-that-matter-for-the-next-5-years-theyre-not-all-technical/",
+      "source": "forbes.com",
+      "published": "2026-12-17T14:49:00+00:00",
+      "summary": "A World Economic Forum study cited by Forbes expects workplace AI deployment across 79% of job roles, while arguing that the next five years will reward more than technical fluency. That makes the transition a question of how people develop judgment, collaboration, and adaptability that travel with them when a job description changes.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": ["AI deployment is expected to reach most job roles.", "Durable skills must extend beyond technical tool use."]
+    },
+    {
+      "title": "AI Spending and Job Cuts Are Moving Together",
+      "url": "https://finance.yahoo.com/technology/ai/articles/companies-cutting-jobs-while-spending-170039636.html",
+      "source": "finance.yahoo.com",
+      "published": "2026-12-18T09:00:00+00:00",
+      "summary": "The report tracks rising AI-linked layoffs across roles including copywriting and customer support while companies increase AI spending. Its practical warning is that workers need time and credible support to map their capabilities into new work before cost-cutting narratives become a verdict on their worth.",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/ffa5a5a3ed63f0038d4efa350447d2009f11be0b7450b9df1188ac73c32875a4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneylion_953%2Fd8baa759354cd9e3e53fe5ddd83f87f8.jpg",
+      "stages": ["Unhook Identity", "Relaunch Yourself"],
+      "keyPoints": ["AI investment and workforce reductions are appearing together.", "Preparation matters most before displaced workers must react."]
+    },
+    {
+      "title": "IBM's Costa Rica Cuts Raise Transition Questions",
+      "url": "https://www.dqindia.com/data-and-ai/ibm-costa-rica-layoffs-india-ai-workforce-restructuring-12927893",
+      "source": "dqindia.com",
+      "published": "2026-12-19T09:09:34+00:00",
+      "summary": "Reported IBM cuts in Costa Rica raise questions about automation, work moving to India, and the company's global workforce strategy. The story makes visible what organizational charts can hide: transition is lived by people whose local relationships, expertise, and prospects are affected by decisions made across borders.",
+      "imageUrl": "https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/19/ibm-costa-rica-job-cuts-2026-12-19-14-39-15.png",
+      "stages": ["Unhook Identity", "Become AI Ready"],
+      "keyPoints": ["The reported cuts connect automation with a global workforce strategy.", "Workforce transitions have local human consequences even when decisions are global."]
+    },
+    {
+      "title": "Qualcomm Cuts Show the Cost of the AI Investment Boom",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900652",
+      "source": "news.sbs.co.kr",
+      "published": "2026-12-19T01:59:04+00:00",
+      "summary": "Qualcomm has confirmed global workforce reductions amid the AI investment boom, according to SBS. The crucial question is not whether efficiency matters, but whether leaders make the new expectations, remaining opportunities, and human responsibilities legible to the people carrying the change.",
+      "imageUrl": "https://img.sbs.co.kr/newimg/news/20261219/202251632_1280.jpg",
+      "stages": ["Unhook Identity", "Reclaim Value"],
+      "keyPoints": ["Qualcomm confirmed global workforce reductions.", "Efficiency claims require clear human terms and accountable leadership."]
+    },
+    {
+      "title": "HR Must Design Work Around Employee-Built Agents",
+      "url": "https://www.hcamag.com/us/specialization/hr-technology/4-ways-ai-will-challenge-hrs-approach-to-work-and-talent/601676",
+      "source": "hcamag.com",
+      "published": "2026-12-18T19:27:22+00:00",
+      "summary": "A ServiceNow executive tells HR leaders to prepare for employee-built agents, shrinking management layers, and new demands on how work is organized. Rather than treating these as isolated technology changes, HR can make readiness real by defining authority, learning paths, and accountability around the tools people use.",
+      "imageUrl": "https://cdn-res.keymedia.com/cms/images/us/035/0394_639332185261384707.jpg",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": ["Employee-built agents change how organizations allocate authority.", "HR has a role in designing learning and accountability around AI-enabled work."]
+    }
+  ],
+  "sourceStatus": "generated"
+}
