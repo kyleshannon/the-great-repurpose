@@ -1,0 +1,61 @@
+{
+  "slug": "2026-12-20-ai-expansion-requires-human-terms",
+  "date": "2026-12-20",
+  "title": "AI Expansion Requires Human Terms",
+  "pattern": "Layoff reporting on Oracle, Amazon, Meta, and Microsoft, alongside young workers' fears about entry-level prospects, shows AI arriving as a labor-market reallocation rather than simply a product feature. A machine-resistant font for creatives and two reports on Apple's possible on-device Siri agents put the same question inside authorship and personal devices: who gets to set the terms when automation reaches more of everyday work? The human task is to protect consent, build adaptable paths into changed roles, and keep judgment accountable as capability scales.",
+  "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+  "imageUrl": "https://images.moneycontrol.com/static-mcnews/2026/12/20261218094529_Tech-Giants-and-AI-Layoffs.png",
+  "stories": [
+    {
+      "title": "Tech Layoffs Show AI's Human Cost",
+      "url": "https://www.moneycontrol.com/technology/tech-layoffs-2026-oracle-amazon-meta-and-microsoft-cut-thousands-of-jobs-as-ai-reshapes-the-industry-article-14107072.html",
+      "source": "Moneycontrol",
+      "published": "2026-12-18T02:00:00+00:00",
+      "summary": "Moneycontrol reports that more than 200,000 technology employees have lost jobs in 2026, with Oracle, Amazon, and Meta among the biggest cutters and AI cited in a third of layoff events. The point is not that people are expendable; it is that employers must make the path from displaced tasks to durable human contribution visible and real.",
+      "imageUrl": "https://images.moneycontrol.com/static-mcnews/2026/12/20261218094529_Tech-Giants-and-AI-Layoffs.png",
+      "stages": ["Unhook Identity", "Relaunch Yourself"],
+      "keyPoints": ["More than 200,000 tech employees have reportedly lost jobs in 2026.", "AI was cited in roughly one-third of layoff events.", "Workers need credible routes from a changing role to their next contribution."]
+    },
+    {
+      "title": "Designing Consent Into Creative Work",
+      "url": "https://techxplore.com/news/2026-12-machineresistant-font-confounds-ai-crawlers.html",
+      "source": "Tech Xplore",
+      "published": "2026-12-19T05:00:00+00:00",
+      "summary": "Tech Xplore covers a machine-resistant font meant to confuse AI crawlers, part of a wider push by creators for permission and legal protection when their work is used for training. The experiment makes authorship concrete: creative value includes the right to decide how one's work is reused, not only the output itself.",
+      "imageUrl": "",
+      "stages": ["Reclaim Value", "Unhook Identity"],
+      "keyPoints": ["The font is designed to make AI crawling harder.", "Creators are pressing for permission and stronger protections.", "Consent and attribution are part of creative value in an AI market."]
+    },
+    {
+      "title": "Apple Signals On-Device Siri Agents",
+      "url": "https://arynews.tv/apple-job-listing-hints-at-on-device-ai-agents-for-siri",
+      "source": "ARY News",
+      "published": "2026-12-20T11:36:50+00:00",
+      "summary": "A Siri job listing points to Apple exploring AI agents that run directly on devices and can handle multi-step tasks. If agents move closer to the user, people will need clearer expectations about what the system may act on and where human approval remains essential.",
+      "imageUrl": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/SIRI.jpg?imageMogr2/format/avif^/gravity/center/crop/1200x675format/avif",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": ["Apple's Siri team is reportedly hiring around on-device agent capability.", "The aim is to improve multi-step task handling on personal devices.", "Agency requires people to understand and supervise what assistants can do."]
+    },
+    {
+      "title": "Apple's Agent Ambition Reaches iPhones",
+      "url": "https://www.newsbytesapp.com/news/science/apple-is-building-ai-agents-to-run-on-iphone/story",
+      "source": "NewsBytes",
+      "published": "2026-12-20T04:14:00+00:00",
+      "summary": "NewsBytes likewise reports that Apple's Siri organization is building advanced iPhone agents for unusually large-scale deployment. The scale matters because everyday users—not only technical teams—will need the confidence and judgment to direct automated systems in their own lives.",
+      "imageUrl": "",
+      "stages": ["Become AI Ready", "Reclaim Value"],
+      "keyPoints": ["The report describes advanced agents being developed for iPhones.", "Consumer-scale deployment makes AI readiness a mainstream need.", "Human judgment remains the layer that gives automation direction."]
+    },
+    {
+      "title": "Young Workers Face a Narrower Onramp",
+      "url": "https://www.miamiherald.com/news/business/article318635426.html",
+      "source": "Miami Herald",
+      "published": "2026-12-18T20:47:00+00:00",
+      "summary": "The Miami Herald reports that young adults are especially worried AI will take jobs, citing polling that finds greater concern among people ages 18 to 34. A changing entry-level market should not become a closed door: institutions and employers need to create ways for newcomers to build judgment, relationships, and visible capability.",
+      "imageUrl": "",
+      "stages": ["Unhook Identity", "Relaunch Yourself"],
+      "keyPoints": ["Younger workers report greater anxiety about AI's effect on jobs.", "The transition is especially acute where careers traditionally begin.", "New onramps must develop human capability alongside technical fluency."]
+    }
+  ],
+  "sourceStatus": "generated"
+}
