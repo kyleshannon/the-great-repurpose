@@ -1,0 +1,100 @@
+{
+  "slug": "2026-12-21-the-transition-needs-more-than-reskilling",
+  "date": "2026-12-21",
+  "title": "The Transition Needs More Than Reskilling",
+  "pattern": "Legacy industrial firms are trying to pair AI fluency with shop-floor expertise, while Bill Gates' warning, GIS Reports' account of threatened entry-level work, and 2027 business forecasts all widen the question beyond individual training. Cygames' refusal to use AI for creative work adds a boundary-setting choice to the picture: a durable transition needs institutions that create real paths, protect human judgment, and let people help decide what work remains worth doing.",
+  "stages": [
+    "Unhook Identity",
+    "Become AI Ready",
+    "Reclaim Value",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://img.autocarpro.in/autocarpro/86626fa4-325e-4f7b-9701-07598b5ab3b2_Untitled-Design-_5_.png",
+  "stories": [
+    {
+      "title": "Legacy Industry Reskilling Must Protect Shop-Floor Expertise",
+      "url": "https://www.autocarpro.in/opinion-column/how-legacy-industrial-companies-are-reskilling-their-workforce-to-work-alongside-ai-and-automation-136706",
+      "source": "autocarpro.in",
+      "published": "2026-12-20T05:10:00+00:00",
+      "summary": "Autocar Professional argues that legacy industrial and automotive firms need to build AI fluency without discarding the practical knowledge embedded on the shop floor. With the World Economic Forum estimating that 64% of workers will need reskilling by 2032, adaptation has to be designed into work rather than assigned as a private burden.",
+      "imageUrl": "https://img.autocarpro.in/autocarpro/86626fa4-325e-4f7b-9701-07598b5ab3b2_Untitled-Design-_5_.png",
+      "stages": [
+        "Unhook Identity",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "The World Economic Forum estimates 64% of workers will need reskilling by 2032.",
+        "Industrial firms must pair new AI capability with the expertise already held by frontline workers.",
+        "Useful transition systems make learning part of the job, not an after-hours demand."
+      ]
+    },
+    {
+      "title": "Reskilling Needs a Future Worth Building Toward",
+      "url": "https://www.forbes.com/sites/rachelwells/2026/12/20/bill-gates-warns-ai-can-end-jobs-whats-the-point-of-reskilling/",
+      "source": "forbes.com",
+      "published": "2026-12-20T14:28:00+00:00",
+      "summary": "Forbes examines Bill Gates' warning that AI could eliminate some jobs permanently as employers adopt more AI and hire less. The challenge is not simply whether people can learn new tools; it is whether employers and institutions provide credible routes into work that remains available.",
+      "imageUrl": "",
+      "stages": [
+        "Unhook Identity",
+        "Relaunch Yourself"
+      ],
+      "keyPoints": [
+        "AI adoption and slower hiring can make reskilling feel disconnected from a real destination.",
+        "Workers need pathways into changed roles, not just another mandate to become employable.",
+        "Portable value matters when a job title no longer guarantees continuity."
+      ]
+    },
+    {
+      "title": "AI Productivity Could Shift Costs to Government",
+      "url": "https://www.gisreportsonline.com/r/ai-labor-market/",
+      "source": "gisreportsonline.com",
+      "published": "2026-12-21T07:00:00+00:00",
+      "summary": "GIS Reports describes a split outcome: AI can raise private-sector productivity while putting entry-level work at risk and increasing pressure on governments to absorb displaced workers. The social question is who bears the cost when institutions capture efficiency before people have a viable next role.",
+      "imageUrl": "https://www.gisreportsonline.com/wp-content/uploads/2026/12/gettyimages-2307864898-1140x760.jpg",
+      "stages": [
+        "Unhook Identity"
+      ],
+      "keyPoints": [
+        "Private-sector productivity gains may coincide with fewer entry-level opportunities.",
+        "Governments could face rising costs as displacement outpaces new work.",
+        "A humane transition cannot leave people to discover its consequences alone."
+      ]
+    },
+    {
+      "title": "Agentic AI Raises the Stakes for Judgment",
+      "url": "https://smefutures.com/how-ai-will-transform-businesses-in-2027-9-predictions-on-agentic-ai-customer-experience-and-the-future-of-work/",
+      "source": "smefutures.com",
+      "published": "2026-12-21T03:44:00+00:00",
+      "summary": "A set of 2027 predictions from SME Futures frames agentic AI, customer experience, and the future of work as connected business changes. As organizations hand more execution to systems, people need the authority and preparation to direct, question, and remain accountable for what those systems do.",
+      "imageUrl": "",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "Agentic AI changes workflows beyond a single tool rollout.",
+        "Human value moves toward direction, discernment, and accountability.",
+        "Readiness includes the power to intervene in systems, not merely operate them."
+      ]
+    },
+    {
+      "title": "Cygames Draws a Creative Boundary Around AI",
+      "url": "https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437",
+      "source": "kotaku.com",
+      "published": "2026-12-20T22:00:00+00:00",
+      "summary": "Kotaku reports that Cygames says it has no intention of using AI for its creative works, while acknowledging fears about job displacement. Its position highlights that organizations can make deliberate choices about where automation belongs and where human creative judgment remains the point.",
+      "imageUrl": "",
+      "stages": [
+        "Unhook Identity",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Cygames is publicly declining to use AI in its creative work.",
+        "The company acknowledges anxiety that automation could replace jobs.",
+        "Creative value includes the human decision about what should be made and why."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
