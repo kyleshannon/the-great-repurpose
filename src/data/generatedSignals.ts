@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-22-automation-needs-human-terms",
+    "date": "2026-12-22",
+    "title": "Automation Needs Human Terms",
+    "pattern": "A study of workers facing AI obsolescence links threatened professional identity to workplace misconduct, while economists question whether companies are using AI to explain layoffs they would have made anyway. Anthropic's warning about students and entry-level work, CargoTech's case for agents in routine tasks, and Dawn's call to protect human self-worth converge on the same question: as automation expands, who sets the terms that preserve judgment, opportunity, and dignity?",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://www.psypost.org/wp-content/uploads/2026/12/stressed-man-at-work.jpg"
+  },
+  {
     "slug": "2026-12-21-the-transition-needs-more-than-reskilling",
     "date": "2026-12-21",
     "title": "The Transition Needs More Than Reskilling",
@@ -2371,6 +2384,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-22-automation-needs-human-terms": {
+    "slug": "2026-12-22-automation-needs-human-terms",
+    "date": "2026-12-22",
+    "title": "Automation Needs Human Terms",
+    "pattern": "A study of workers facing AI obsolescence links threatened professional identity to workplace misconduct, while economists question whether companies are using AI to explain layoffs they would have made anyway. Anthropic's warning about students and entry-level work, CargoTech's case for agents in routine tasks, and Dawn's call to protect human self-worth converge on the same question: as automation expands, who sets the terms that preserve judgment, opportunity, and dignity?",
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://www.psypost.org/wp-content/uploads/2026/12/stressed-man-at-work.jpg",
+    "stories": [
+      {
+        "title": "AI Obsolescence Fears Can Spill Into Work",
+        "url": "https://www.psypost.org/new-study-workers-worried-ai-will-erase-their-profession-are-more-likely-to-justify-unethical-behavior-and-act-out-at-work/",
+        "source": "psypost.org",
+        "published": "2026-12-20T12:00:58+00:00",
+        "summary": "Research in Occupational Health Science finds that workers who fear AI will make their profession obsolete are more likely to rationalize misconduct, from slacking off to wasting supplies. The finding makes the emotional cost of displacement concrete: change managed as a threat can corrode trust before a job ever disappears.",
+        "imageUrl": "https://www.psypost.org/wp-content/uploads/2026/12/stressed-man-at-work.jpg",
+        "stages": [
+          "Unhook Identity",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "Fear of professional obsolescence was linked to justifying unethical workplace behavior.",
+          "The human transition needs support before anxiety becomes disengagement."
+        ]
+      },
+      {
+        "title": "Economists Question AI Layoff Narratives",
+        "url": "https://www.businessinsider.com/ai-layoffs-tech-economists-job-market-2026-12",
+        "source": "businessinsider.com",
+        "published": "2026-12-21T17:55:20.220000+00:00",
+        "summary": "Economists are questioning whether companies sometimes invoke AI when announcing layoffs for reasons rooted in older business pressures. Honest language matters because people cannot prepare for a transition when the story of why it is happening is treated as public relations.",
+        "imageUrl": "",
+        "stages": [
+          "Reclaim Value",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "Some economists see reason to be skeptical of AI-first explanations for layoffs.",
+          "Workers need truthful context to make meaningful next-step decisions."
+        ]
+      },
+      {
+        "title": "Anthropic Flags Risks To Thinking And Entry Jobs",
+        "url": "https://www.arabtimesonline.com/news/anthropic-warns-ai-could-weaken-students-thinking-skills-and-threaten-entry-level-jobs/",
+        "source": "arabtimesonline.com",
+        "published": "2026-12-22T06:31:00+00:00",
+        "summary": "Anthropic warns that excessive dependence on AI could weaken students' critical-thinking skills while putting entry-level work under pressure. That makes AI readiness more than tool fluency: newcomers need places to practice judgment, build confidence, and earn a real start.",
+        "imageUrl": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/21/thumbs/400x400/154847.jpg",
+        "stages": [
+          "Become AI Ready",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "AI dependence can erode the critical thinking students need to develop.",
+          "Entry-level opportunity remains a vital onramp for capability and belonging."
+        ]
+      },
+      {
+        "title": "CargoTech Chooses Humans Or Agents By Task",
+        "url": "https://www.ajot.com/news/cargotech-human-or-ai-agent-getting-the-job-done-with-the-best-fit-approach",
+        "source": "ajot.com",
+        "published": "2026-12-21T01:49:00+00:00",
+        "summary": "CargoTech argues that high-volume, low-risk messages can be handled by AI agents, especially overnight, while the right approach depends on the task. This is a useful operational distinction: automation can take repetitive execution without pretending that every part of a job is interchangeable.",
+        "imageUrl": "https://www.ajot.com/images/uploads/article/_large/CargoTech_Human_or_AI_agent_getting_the_job_done_with_the_best_fit_approach.jpg",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "Routine, high-volume work may be a strong fit for agentic AI.",
+          "Task design should clarify where human judgment adds the most value."
+        ]
+      },
+      {
+        "title": "Human Worth Cannot Be Reduced To Tasks",
+        "url": "https://www.dawn.com/news/2052664",
+        "source": "dawn.com",
+        "published": "2026-12-21T01:46:49+00:00",
+        "summary": "Dawn reflects on AI agents' expanding range of tasks and the evidence of labor-time replacement, asking what remains of human self-worth in the shift. The answer cannot be a new productivity metric; it has to include agency, contribution, and a social role people can recognize as meaningful.",
+        "imageUrl": "https://i.dawn.com/large/2025/11/24092021f268bb8.webp",
+        "stages": [
+          "Unhook Identity",
+          "Discover Purpose"
+        ],
+        "keyPoints": [
+          "AI's expanding task range can make labor-time replacement feel personal.",
+          "Human value needs a foundation broader than output alone."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-21-the-transition-needs-more-than-reskilling": {
     "slug": "2026-12-21-the-transition-needs-more-than-reskilling",
     "date": "2026-12-21",
