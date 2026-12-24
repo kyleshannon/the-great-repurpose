@@ -1,0 +1,97 @@
+{
+  "slug": "2026-12-24-capability-means-knowing-what-to-do",
+  "date": "2026-12-24",
+  "title": "Capability Means Knowing What To Do",
+  "pattern": "Indeed’s workforce survey and OpenAI’s plan for an academy expose a gap between access to AI and the ability to turn it into meaningful work. McKinsey’s reported effort to make AI spending more deliberate, Reliance’s governed access to information for store employees, and designers’ renewed emphasis on visible craft all point to the same opportunity: learn to choose, direct and make things with AI, rather than equating its use with value.",
+  "stages": [
+    "Become AI Ready",
+    "Reclaim Value",
+    "Discover Purpose",
+    "Unhook Identity",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://d341ezm4iqaae0.cloudfront.net/hiringlaborg/2026/12/22114859/OfficeCulture_LargeGroups_largegroupofpeopleworkinginofficespace_getty25_compressed.jpg",
+  "stories": [
+    {
+      "title": "AI Adoption Outpaces Support for Workers",
+      "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/",
+      "source": "hiringlab.indeed.com",
+      "published": "2026-12-22T16:48:56+00:00",
+      "summary": "Across eight countries, Indeed Hiring Lab found that monthly workplace AI use rose from 44% to 53% in a year, while 55% of AI users still reported insufficient training. The survey also found that 41% of daily users feared losing their jobs. Learning to use the tool cannot substitute for a credible path toward future work.",
+      "imageUrl": "https://d341ezm4iqaae0.cloudfront.net/hiringlaborg/2026/12/22114859/OfficeCulture_LargeGroups_largegroupofpeopleworkinginofficespace_getty25_compressed.jpg",
+      "stages": [
+        "Become AI Ready",
+        "Unhook Identity"
+      ],
+      "keyPoints": [
+        "Employer encouragement was much more common among knowledge workers than manual workers.",
+        "Greater efficiency and fear about one's job can coexist; survey associations do not prove causation."
+      ]
+    },
+    {
+      "title": "OpenAI Recruits a Leader for Organizational Reinvention",
+      "url": "https://openai.com/careers/global-head-of-ai-transformation-academy-san-francisco/",
+      "source": "openai.com",
+      "published": "",
+      "summary": "An OpenAI job listing describes plans for a global transformation academy that combines research, executive education and practical experimentation across industries. Its proposed integrator program would help people redesign how their colleagues work, measure the impact and teach others. That is a distinct profession: translating technical possibility into changes that actually help people.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6iFRMxhUWyxFR6zpThf2Am/1f826b5095ca8854064989ecec465049/SEO_Banner_2400x1350_04.png?w=1600&h=900&fit=fill",
+      "stages": [
+        "Relaunch Yourself",
+        "Discover Purpose"
+      ],
+      "keyPoints": [
+        "The listing describes a proposed academy, not a completed program.",
+        "The role explicitly values original research, teaching, storytelling and hands-on AI experience."
+      ]
+    },
+    {
+      "title": "Designers See New Value in Showing Their Craft",
+      "url": "https://www.creativebloq.com/features/wonky-warm-and-borrowed-the-big-graphic-design-trends-for-2027",
+      "source": "creativebloq.com",
+      "published": "2026-12-22T13:00:00+00:00",
+      "summary": "Creative Bloq interviewed designers about next year's branding trends: as AI can generate both polish and apparent imperfection, some expect behind-the-scenes evidence of the maker's process to become more important. One example is Apple's filmed experiment with sound rippling through liquid for its music identity. Craft becomes something audiences can understand, not merely a visual style.",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/AnaUJbGBPhEe96MWeBHbXe-1024-80.jpg",
+      "stages": [
+        "Reclaim Value",
+        "Discover Purpose"
+      ],
+      "keyPoints": [
+        "AIGA NY president Justin Wong expects audiences to put more value on visible human authorship.",
+        "The predictions are professional perspectives, not measured changes in consumer demand."
+      ]
+    },
+    {
+      "title": "McKinsey Moves From AI Volume Toward AI Judgment",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/mckinsey-cfo-yuval-atsmon-and-global-tech-head-kate-smaje-are-calling-some-employees-to-ask-how-many-/articleshow/137000987.cms",
+      "source": "timesofindia.indiatimes.com",
+      "published": "2026-12-24T09:01:00+05:30",
+      "summary": "The Times of India, citing Financial Times reporting, says McKinsey's AI token consumption increased thirtyfold from January to September. Rather than impose a hard cap, it is reportedly helping consultants choose less expensive models and use prompts more efficiently. A valuable professional skill is deciding when computation is worth using, not simply maximizing the amount of it.",
+      "imageUrl": "https://static.toiimg.com/thumb/msid-137001011,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "The firm reportedly provides staff with usage and cost comparisons.",
+        "More tokens consumed is not evidence of more valuable work."
+      ]
+    },
+    {
+      "title": "Reliance Gives Store Employees Access to Shared Intelligence",
+      "url": "https://www.financialexpress.com/business/news/reliance-turns-to-databricks-for-ai-push/4418000/",
+      "source": "financialexpress.com",
+      "published": "2026-12-23T20:38:00+05:30",
+      "summary": "Financial Express reports that Reliance has brought customer data spanning more than 800 million people onto a governed private-cloud platform. Executives describe retail employees using conversational AI to turn information into decisions across tens of thousands of stores. The meaningful test is whether workers can act more effectively with authorized information, not just whether their employer has installed another platform.",
+      "imageUrl": "https://images.financialexpressdigital.com/2026/12/sd_bdb4a6.jpg",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Permissions restrict which data employees and agents can use, according to the company.",
+        "Management reports much faster decisions; independent results were not supplied."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
