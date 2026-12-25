@@ -1,5 +1,19 @@
 [
   {
+    "slug": "2026-12-25-progress-requires-more-than-technological-capability",
+    "date": "2026-12-25",
+    "title": "Progress Requires More Than Technological Capability",
+    "pattern": "Ford’s reported return to experienced engineers and Chinese humanities students reconsidering their education expose a shared question: what human capabilities survive a change in job description? India’s lack of displacement data, its executives’ concerns about AI deployment, and TIME’s account of weakening public confidence all point toward the same challenge: people need a voice, a direction, and evidence that the changes being made actually serve them.",
+    "stages": [
+      "Reclaim Value",
+      "Become AI Ready",
+      "Discover Purpose",
+      "Unhook Identity",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://images.financialexpressdigital.com/2026/12/ai-layoffs-rehiring-workers.jpg"
+  },
+  {
     "slug": "2026-12-24-capability-means-knowing-what-to-do",
     "date": "2026-12-24",
     "title": "Capability Means Knowing What To Do",
@@ -18,7 +32,12 @@
     "date": "2026-12-23",
     "title": "Autonomous Work Needs Human Accountability",
     "pattern": "Agents seeking paid work and sending existential questions to philosopher Henry Shevlin make autonomy feel less like a distant technical feature and more like a social relationship. A new framework for worker autonomy, ASEAN's uneven AI-literacy picture, and the year's expanding creative tools sharpen the same tension: capability can move quickly, but people still need clear authority, preparation, and accountability for the work it changes.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://forklog.com/wp-content/uploads/AI-agents-II-agenty-2.webp"
   },
   {
@@ -52,7 +71,12 @@
     "date": "2026-12-20",
     "title": "AI Expansion Requires Human Terms",
     "pattern": "Layoff reporting on Oracle, Amazon, Meta, and Microsoft, alongside young workers' fears about entry-level prospects, shows AI arriving as a labor-market reallocation rather than simply a product feature. A machine-resistant font for creatives and two reports on Apple's possible on-device Siri agents put the same question inside authorship and personal devices: who gets to set the terms when automation reaches more of everyday work? The human task is to protect consent, build adaptable paths into changed roles, and keep judgment accountable as capability scales.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://images.moneycontrol.com/static-mcnews/2026/12/20261218094529_Tech-Giants-and-AI-Layoffs.png"
   },
   {
@@ -60,7 +84,11 @@
     "date": "2026-12-19",
     "title": "AI Restructuring Needs Human Infrastructure",
     "pattern": "The World Economic Forum skills picture, layoff reports involving IBM and Qualcomm, and a warning about exposed roles all describe organizations treating AI investment and workforce redesign as the same move. Meanwhile, HR leaders are being asked to manage employee-built agents and thinner management layers. The human test is whether companies build practical ways for people to learn, exercise judgment, and move into altered work—or leave them to absorb a restructuring they did not design.",
-    "stages": ["Unhook Identity", "Become AI Ready", "Reclaim Value"],
+    "stages": [
+      "Unhook Identity",
+      "Become AI Ready",
+      "Reclaim Value"
+    ],
     "imageUrl": "https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/19/ibm-costa-rica-job-cuts-2026-12-19-14-39-15.png"
   },
   {
@@ -68,7 +96,11 @@
     "date": "2026-12-18",
     "title": "Career Starts Need Human Infrastructure",
     "pattern": "Goldman Sachs' uneven layoff signal, White House claims about new openings, and two stories about graduates all point to the same gap: job-market headlines do not provide a pathway into changing work. Western Governors University and career advisers are asking young people to build adaptability and relationships, while Forbes argues that organizations must practice stopping AI agents before expanding their access. The transition needs institutions that teach judgment, create credible entry points, and keep people responsible for the systems reshaping their prospects.",
-    "stages": ["Unhook Identity", "Relaunch Yourself", "Become AI Ready"],
+    "stages": [
+      "Unhook Identity",
+      "Relaunch Yourself",
+      "Become AI Ready"
+    ],
     "imageUrl": "https://goodmenproject.com/wp-content/uploads/2026/12/job-search-graduate-meets-potential-employer-istock-gm2160858505.jpg"
   },
   {
@@ -255,7 +287,11 @@
     "date": "2026-12-03",
     "title": "As AI Takes Execution, Judgment Moves Upstream",
     "pattern": "Beacon's research is prompting a new question about the value of engineering experience as AI frees time and sales hiring grows, while a Forbes technology leader argues that software factories are investing in production faster than proof and release assurance. A SHElikes reskilling program, Playtika's reported 15% workforce cut, and NHK's examination of an \"intelligence explosion\" all bring the human stakes into view: people need credible ways to build judgment, demonstrate it and carry it into work whose execution layer is changing fast.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready"
+    ],
     "imageUrl": "https://imageio.forbes.com/specials-images/imageserve/6b0eff02ecb5956baf3db120/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds"
   },
   {
@@ -263,7 +299,12 @@
     "date": "2026-12-02",
     "title": "Human Boundaries Shape AI Work",
     "pattern": "TBWA Australia, RMIT University and the Australian Writers' Guild are using a machine-resistant font to defend creative work, while Playtika's reported AI-linked layoffs show the pressure on existing roles. Amazon's controlled WorkSpaces agents and employers' renewed emphasis on human skills make the other half of the story visible: AI work needs clear rules about what systems may do, what people remain accountable for, and how human contribution is recognized.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://campaignbrief.com/wp-content/uploads/2026/12/sans-ai-1-scramble-2560x1600-2-1024x640.jpeg"
   },
   {
@@ -271,7 +312,12 @@
     "date": "2026-12-01",
     "title": "Human Work Needs More Than A Title",
     "pattern": "Newsweek traces AI's effect on job titles while Forbes examines both workforce forecasting and the off-the-record work that resists automation. New Jersey's call for worker protection and a Fortune argument for repositioning every worker make the same human tension visible: as roles become less stable and more comparable to AI, people need honest systems for naming their contribution, protecting their income and carrying their judgment into what comes next.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2286288443-b9da22.png?w=1200&crop=1"
   },
   {
@@ -279,7 +325,12 @@
     "date": "2026-11-30",
     "title": "AI Adoption Needs Human Connection",
     "pattern": "Neysa is framing AI deployment as a workforce-development challenge, while Canva's layoffs test how leaders explain an AI-era restructuring. A creative-industry reflection, global worker research on connection, and a call for systemic redesign all point to the same tension: organizations can redesign work with AI only if they also protect the judgment, relationships and learning that make people able to shape the change.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://media.assettype.com/analyticsinsight%2F2026-11-30%2F65len3cx%2FSwapna-Uchil-CHRO-Neysa.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
   },
   {
@@ -287,7 +338,12 @@
     "date": "2026-11-29",
     "title": "Career Renewal Needs Public Investment",
     "pattern": "Moniepoint CEO Tosin Eniolorunda warns that AI could displace white-collar workers just as Malaysian experts propose an AI wealth fund for skills training. A young-professionals mentorship program, a reflection on creative expression, and a case for AI-informed career education point to the same choice: people need institutions that fund reflection, learning and new forms of contribution instead of treating transition as an individual problem to solve alone.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://cdn.nairametrics.com/wp-content/uploads/2026/11/Tosin-Eniolorunda-e1690821142107.webp"
   },
   {
@@ -295,7 +351,13 @@
     "date": "2026-11-28",
     "title": "AI Changes The Terms Of Work",
     "pattern": "Allstate's reported AI-driven cuts, Bay Area graduates facing a changed hiring process, and calls to move workers from AI anxiety to agency reveal that the transition is already shaping who gets in and who stays in. As CFOs try to distinguish AI spending from redesigned work and Carew Papritz asks what work is for, the human task is to make new terms legible, fair and purposeful rather than simply faster.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Discover Purpose", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Discover Purpose",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://media.assettype.com/analyticsinsight%2F2026-11-28%2F96x1nhhg%2FFrom-AI-Anxiety-to-AI-Agency-Building-a-Workforce-That-Can-Work-with-Intelligent-Systems.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
   },
   {
@@ -303,7 +365,12 @@
     "date": "2026-11-27",
     "title": "AI Transition Needs Shared Career Infrastructure",
     "pattern": "SAP's planned cuts, Tamil Nadu's weaker campus placements and JPMorgan's estimate of 24 million at-risk knowledge-worker jobs show career entry and role security being redrawn together. As AgentLocker maps thousands of tools competing for payroll and workers report little employer reskilling, the human tension is whether institutions will build credible paths into changed work or leave people to absorb the transition alone.",
-    "stages": ["Unhook Identity", "Reclaim Value", "Become AI Ready", "Relaunch Yourself"],
+    "stages": [
+      "Unhook Identity",
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself"
+    ],
     "imageUrl": "https://www.cio.com/wp-content/uploads/2026/10/4240684-0-39886800-1793125339-shutterstock_2423167951.jpg?quality=50&strip=all&w=1024"
   },
   {
@@ -350,7 +417,12 @@
     "date": "2026-11-23",
     "title": "AI Needs Human Learning Systems",
     "pattern": "A Japanese workplace reflection asks why people work when AI can absorb more execution, while another argues that experienced employees should become AI teachers rather than be treated as a reskilling problem. Forbes looks ahead to workplace trends, Federal Reserve Chair Kevin Warsh weighs productivity against job risk, and Teamily imagines human-agent teams as a new social layer of the internet. Together they make learning a system-design question: people need meaningful roles, experienced guides and accountable institutions as AI changes the work around them.",
-    "stages": ["Become AI Ready", "Reclaim Value", "Discover Purpose", "Unhook Identity"],
+    "stages": [
+      "Become AI Ready",
+      "Reclaim Value",
+      "Discover Purpose",
+      "Unhook Identity"
+    ],
     "imageUrl": "https://assets.st-note.com/production/uploads/images/339266047/rectangle_large_type_2_fe0c71440109061da1d659163c721ff5.jpeg?fit=bounds&quality=85&width=1280"
   },
   {
