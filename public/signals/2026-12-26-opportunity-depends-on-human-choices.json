@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-26-opportunity-depends-on-human-choices",
+  "date": "2026-12-26",
+  "title": "Opportunity Depends on Human Choices",
+  "pattern": "The World Economic Forum sees job growth alongside a skills gap, while telecom cuts show why AI is not a sufficient explanation for every lost role. McKinsey’s operating-model research, IIT Madras educators’ paths into AI, and India’s proposed safeguards all point to the same human question: who gets the preparation, judgment and voice to shape what comes next?",
+  "stages": [
+    "Become AI Ready",
+    "Reclaim Value",
+    "Unhook Identity",
+    "Discover Purpose"
+  ],
+  "imageUrl": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/future-of-jobs-report-2027-ai.jpg",
+  "stories": [
+    {
+      "title": "Job Growth Forecast Hides a Skills Gap",
+      "url": "https://www.geeky-gadgets.com/wef-future-jobs-report-2027-ai/",
+      "source": "geeky-gadgets.com",
+      "published": "2026-12-24T11:00:00+00:00",
+      "summary": "The World Economic Forum forecasts a net gain of 89 million jobs by 2032 across the surveyed formal economy, while warning that many workers may lack pathways into growing roles. The aggregate projection is not a promise to any individual: access to training and a credible route into new work determine who can benefit.",
+      "imageUrl": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/future-of-jobs-report-2027-ai.jpg",
+      "stages": [
+        "Unhook Identity",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "The projection combines job creation and displacement across multiple forces.",
+        "A growing job market can still leave workers without a practical transition."
+      ]
+    },
+    {
+      "title": "Telecom Job Cuts Demand Better Explanations",
+      "url": "https://www.lightreading.com/ai-machine-learning/the-year-in-layoffs-and-job-cuts-ai-is-having-no-impact-yet-",
+      "source": "lightreading.com",
+      "published": "2026-12-23T00:30:00+00:00",
+      "summary": "Light Reading finds that telecom companies and suppliers have continued to cut staff, but sees little evidence that AI is the primary cause. Verizon had already reduced its workforce substantially before ChatGPT launched. Workers deserve explanations grounded in evidence, because the story leaders tell about a cut shapes how people understand their own prospects.",
+      "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3b9ef82bf657f247/69284965dd0bff1d698b2ace/unemployment_queue_16x9_source_Photo_12-Alamy_Stock_Photo.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "stages": [
+        "Unhook Identity",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Telecom headcount reductions predate the current generative AI boom.",
+        "Attributing every cut to AI can obscure other business decisions."
+      ]
+    },
+    {
+      "title": "AI Transformation Still Depends on Judgment",
+      "url": "https://www.livemint.com/technology/ailed-business-transformation-to-drive-enterprise-value-make-human-leadership-critical-for-future-workforce-mckinsey-11797919113816.html",
+      "source": "livemint.com",
+      "published": "2026-12-22T05:58:33+00:00",
+      "summary": "A McKinsey report cited by Mint finds that organizations redesigning operating models around AI were about twice as likely to report meaningful enterprise value as automation-focused peers. It also emphasizes judgment, trust and a shared purpose. A redesigned workflow needs people with authority to decide what should be built and who benefits.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
+      "stages": [
+        "Reclaim Value",
+        "Discover Purpose"
+      ],
+      "keyPoints": [
+        "Operating-model redesign outperformed an automation-only approach in the reported survey.",
+        "Human judgment and ownership remain central to the new work."
+      ]
+    },
+    {
+      "title": "Students Can Enter AI From Many Disciplines",
+      "url": "https://indianexpress.com/article/education/ai-careers-commerce-psychology-linguistics-after-class-12-non-tech-backgrounds-expert-advice-bodhanai-iit-madras-11021807/",
+      "source": "indianexpress.com",
+      "published": "2026-12-26T09:26:49+00:00",
+      "summary": "IIT Madras educators describe three routes: building AI, building with it, and using it within a profession. Their example of a reading app needs linguists, psychologists and educators alongside engineers. Students can connect domain expertise to a real problem instead of assuming a technical degree is the only path to contribution.",
+      "imageUrl": "https://images.indianexpress.com/2026/12/iit-madras-profs-ai-careers-non-tech.jpg",
+      "stages": [
+        "Become AI Ready",
+        "Discover Purpose"
+      ],
+      "keyPoints": [
+        "AI projects can combine engineering with language, psychology and education.",
+        "Practical projects help students test how their interests can contribute."
+      ]
+    },
+    {
+      "title": "India Invites Public Input on AI Safeguards",
+      "url": "https://www.careerindia.com/news/meity-ai-regulation-consultation-2027-career-opportunities-students-job-seekers-011-70701.html",
+      "source": "careerindia.com",
+      "published": "2026-12-26T14:31:15+00:00",
+      "summary": "India’s technology ministry has opened consultation on possible AI safeguards, including human review of consequential decisions and evaluation of powerful models. CareerIndia connects those proposals to opportunities in testing, documentation and governance. The framework is not final; people can develop these capabilities while helping shape the rules that affect them.",
+      "imageUrl": "https://images.careerindia.com/img/2026/12/meity-ai-regulation-consultation-2027-career-opportunities-students-job-seekers_1200x675_1798250469321_.jpg",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "The consultation explores safeguards and does not establish final law.",
+        "Evaluation and governance offer ways to contribute beyond building models."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
