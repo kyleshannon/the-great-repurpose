@@ -3,6 +3,19 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-27-human-agency-needs-deliberate-practice",
+    "date": "2026-12-27",
+    "title": "Human Agency Needs Deliberate Practice",
+    "pattern": "The Big Four are attempting to restore experience through AI simulations, Cornell researchers are examining who stays and how workers learn to direct machines, and a Boulder cooperative gives users a part in governing their tools. Bain’s audience research offers a parallel challenge for creators: as AI takes on more execution, we have to deliberately build the judgment, relationships and creative ownership that make human contributions valuable.",
+    "stages": [
+      "Reclaim Value",
+      "Become AI Ready",
+      "Discover Purpose",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/1222_ai_workplace_tnd.jpg?itok=HYkJe3-Z"
+  },
+  {
     "slug": "2026-12-26-opportunity-depends-on-human-choices",
     "date": "2026-12-26",
     "title": "Opportunity Depends on Human Choices",
@@ -2438,6 +2451,102 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-27-human-agency-needs-deliberate-practice": {
+    "slug": "2026-12-27-human-agency-needs-deliberate-practice",
+    "date": "2026-12-27",
+    "title": "Human Agency Needs Deliberate Practice",
+    "pattern": "The Big Four are attempting to restore experience through AI simulations, Cornell researchers are examining who stays and how workers learn to direct machines, and a Boulder cooperative gives users a part in governing their tools. Bain’s audience research offers a parallel challenge for creators: as AI takes on more execution, we have to deliberately build the judgment, relationships and creative ownership that make human contributions valuable.",
+    "stages": [
+      "Reclaim Value",
+      "Become AI Ready",
+      "Discover Purpose",
+      "Relaunch Yourself"
+    ],
+    "imageUrl": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/1222_ai_workplace_tnd.jpg?itok=HYkJe3-Z",
+    "stories": [
+      {
+        "title": "Consultants Recreate the Experience AI Removes",
+        "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
+        "source": "businessinsider.com",
+        "published": "2026-12-23T10:32:01.297000+00:00",
+        "summary": "Deloitte, EY, KPMG and PwC are using simulated client encounters and AI evaluation exercises to develop staff as routine junior assignments disappear. EY reports 240,000 role-play sessions completed by 66,000 employees over four months. Practice volume alone does not demonstrate professional judgment; firms still need to create encounters in which younger workers can develop it.",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "imageUrl": "",
+        "keyPoints": [
+          "KPMG began simulation training in tax, and PwC uses AI coaches across seniority levels.",
+          "A realistic practice environment can help rebuild the learning opportunities that automation removes."
+        ]
+      },
+      {
+        "title": "AI Sales Practice Changes Who Stays",
+        "url": "https://news.cornell.edu/stories/2026/12/sales-training-ai-creates-efficient-introverted-workplace",
+        "source": "news.cornell.edu",
+        "published": "2026-12-22T00:00:00+00:00",
+        "summary": "A Cornell-led randomized field experiment assigned 187 new sales recruits at a Chinese medical equipment company to train with peers or simulated prospects. AI trainees made somewhat more calls and were more likely to stay, but the retained groups had different personality profiles. The lesson is to measure not only execution but the human mix that a redesigned workplace encourages.",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "imageUrl": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/1222_ai_workplace_tnd.jpg?itok=HYkJe3-Z",
+        "keyPoints": [
+          "The experiment examined early retention, not a shift in participants' personalities.",
+          "Relationship-oriented work makes longer-term customer and team outcomes important to evaluate."
+        ]
+      },
+      {
+        "title": "Researchers Ask Whether AI Builds Management Skills",
+        "url": "https://business.cornell.edu/news/2026/12/21/grant-supports-study-ais-impact-managerial-skills/",
+        "source": "business.cornell.edu",
+        "published": "2026-12-21T17:12:25+00:00",
+        "summary": "Cornell's Benjamin Leyden and Monash University's Daniela Scur have received a $199,889 grant to study how delegating work and checking outputs affect what people gain from AI. They plan randomized access to an assistant inside a U.S. organization. The experiment asks whether directing AI could help workers build management capacity before they ever manage people.",
+        "stages": [
+          "Become AI Ready",
+          "Relaunch Yourself"
+        ],
+        "imageUrl": "https://business.cornell.edu/wp-content/uploads/2026/12/Everyone-is-a-manager-3200x2400-1-scaled.jpg",
+        "keyPoints": [
+          "The planned study separates delegation ability from verification ability.",
+          "This is a research question, not evidence that AI has already improved managerial skill."
+        ]
+      },
+      {
+        "title": "An AI Cooperative Makes Users Participants",
+        "url": "https://www.colorado.edu/lab/medlab/2026/12/22/what-joining-ai-cooperative-taught-me-about-technology",
+        "source": "colorado.edu",
+        "published": "2026-12-22T00:00:00+00:00",
+        "summary": "A contributor to CU Boulder's Media Economies Design Lab describes joining the Inference Cooperative, a shared AI service in which members make proposals and vote. The writer became a community steward despite limited coding experience. That is a concrete example of people contributing human strengths to the shape of technology, rather than learning only how to use it.",
+        "stages": [
+          "Discover Purpose",
+          "Reclaim Value"
+        ],
+        "imageUrl": "https://www.colorado.edu/lab/medlab/sites/default/files/2026-12/Screenshot%202026-12-22%20at%2014-04-01%20Inference%20Cooperative%20%E2%80%94%20AI%20governed%20together.png",
+        "keyPoints": [
+          "The cooperative offers shared chat and API infrastructure with member governance.",
+          "Community-building, onboarding and collaboration are contributions alongside technical development."
+        ]
+      },
+      {
+        "title": "Young Audiences Put a Premium on Human Storytelling",
+        "url": "https://www.thecooldown.com/green-tech/young-us-audiences-reject-ai-content/",
+        "source": "thecooldown.com",
+        "published": "2026-12-27T07:16:00+00:00",
+        "summary": "The Cool Down reports a Bain survey in which 53% of U.S. respondents aged 18–24 said they would avoid AI-generated media, compared with 43% in 2025. The report also distinguishes creative execution from behind-the-scenes assistance. This is stated preference rather than observed consumption, but it offers a reason to keep artistic judgment and audience trust visible.",
+        "stages": [
+          "Reclaim Value",
+          "Discover Purpose"
+        ],
+        "imageUrl": "https://www.thecooldown.com/wp-content/uploads/2026/12/0-percent-AI.jpg",
+        "keyPoints": [
+          "Survey respondents expressed different levels of acceptance depending on media format and how AI was used.",
+          "AI can support creative work without making the creator's perspective disposable."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-26-opportunity-depends-on-human-choices": {
     "slug": "2026-12-26-opportunity-depends-on-human-choices",
     "date": "2026-12-26",
