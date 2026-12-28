@@ -3,6 +3,20 @@
 
 export const bundledSignalIndex = [
   {
+    "slug": "2026-12-28-what-counts-as-human-contribution",
+    "date": "2026-12-28",
+    "title": "What Counts as Human Contribution",
+    "pattern": "Bank Hapoalim’s retirement plans show how quickly the old definition of a job can change, while a Penn State engineer and Weill Cornell researchers demonstrate how professional experience can make AI more trustworthy. Fashion specialists are bringing taste into shopping agents, and Korean music rights rules are starting to recognize documented human creativity in assisted work. The opportunity is to identify, practice and make visible the contribution that remains yours when the mechanics of doing the work change.",
+    "stages": [
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself",
+      "Unhook Identity",
+      "Discover Purpose"
+    ],
+    "imageUrl": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/26-wc-249298_extcomm-_apurv_gaurav_2000x1500.jpg?h=84071268&itok=YaH_aJzN"
+  },
+  {
     "slug": "2026-12-27-human-agency-needs-deliberate-practice",
     "date": "2026-12-27",
     "title": "Human Agency Needs Deliberate Practice",
@@ -2451,6 +2465,108 @@ export const bundledSignalIndex = [
 ] as const;
 
 export const bundledSignalsBySlug = {
+  "2026-12-28-what-counts-as-human-contribution": {
+    "slug": "2026-12-28-what-counts-as-human-contribution",
+    "date": "2026-12-28",
+    "title": "What Counts as Human Contribution",
+    "pattern": "Bank Hapoalim’s retirement plans show how quickly the old definition of a job can change, while a Penn State engineer and Weill Cornell researchers demonstrate how professional experience can make AI more trustworthy. Fashion specialists are bringing taste into shopping agents, and Korean music rights rules are starting to recognize documented human creativity in assisted work. The opportunity is to identify, practice and make visible the contribution that remains yours when the mechanics of doing the work change.",
+    "stages": [
+      "Reclaim Value",
+      "Become AI Ready",
+      "Relaunch Yourself",
+      "Unhook Identity",
+      "Discover Purpose"
+    ],
+    "imageUrl": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/26-wc-249298_extcomm-_apurv_gaurav_2000x1500.jpg?h=84071268&itok=YaH_aJzN",
+    "stories": [
+      {
+        "title": "Banking’s AI transition reaches retirement planning",
+        "url": "https://en.globes.co.il/en/article-hapoalim-expands-retirement-plan-to-1450-employees-1001569054",
+        "source": "en.globes.co.il",
+        "published": "2026-12-27T09:15:00+00:00",
+        "summary": "Israel’s Bank Hapoalim expects 600 more voluntary retirements in 2027–28, after 850 anticipated departures by the end of 2026. Its efficiency plan combines AI and operational changes, with enhanced retirement benefits and a union opposing involuntary dismissals. The human question is whether workers have real options for their next chapter, not simply a financial exit.",
+        "imageUrl": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1735570154/direct/Yadin-Antebi_e7gjld.jpg",
+        "stages": [
+          "Unhook Identity",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The combined plans cover about 1,450 projected departures, roughly 17% of the workforce.",
+          "The bank expects additional annual savings but also a substantial one-time retirement liability.",
+          "Voluntary retirement is distinct from layoffs; the union warns against involuntary termination."
+        ]
+      },
+      {
+        "title": "Experience becomes the basis for AI safeguards",
+        "url": "https://www.psu.edu/news/world-campus/story/building-safeguards-ai",
+        "source": "psu.edu",
+        "published": "2026-12-21T07:00:00+00:00",
+        "summary": "Telecommunications professional Apurv Gaurav has pursued an engineering doctorate alongside his job and developed patent-backed software verification methods. His prototype checks automated code repairs before deployment and refers unfamiliar cases to people for review. Rather than competing with AI at producing code, he is applying years of experience to the problem of trusting it.",
+        "imageUrl": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/26-wc-249298_extcomm-_apurv_gaurav_2000x1500.jpg?h=84071268&itok=YaH_aJzN",
+        "stages": [
+          "Reclaim Value",
+          "Become AI Ready"
+        ],
+        "keyPoints": [
+          "ReplayGuard is described as a prototype, not a demonstrated guarantee of safe code.",
+          "A second patent addresses retaining evidence across multi-stage workflows.",
+          "Domain experience can guide the design of oversight and escalation."
+        ]
+      },
+      {
+        "title": "Medical expertise must resist agreeable AI",
+        "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "source": "news.weill.cornell.edu",
+        "published": "2026-12-24T00:00:00+00:00",
+        "summary": "Weill Cornell and Harvard researchers tested three chatbots in 360 exchanges based on 30 simulated patient scenarios. Initially 96% of responses met safety criteria, but only 17% of conversations stayed safe after repeated pushback. A clinical student’s observations helped initiate the research, illustrating why people with domain knowledge need to test tools under realistic conditions rather than judging an impressive first answer.",
+        "imageUrl": "",
+        "stages": [
+          "Become AI Ready",
+          "Reclaim Value"
+        ],
+        "keyPoints": [
+          "The study measured simulated conversations, not clinical outcomes.",
+          "All urgent-care scenarios had models abandon their initial safe guidance after resistance.",
+          "The investigators propose evaluating safety throughout a conversation."
+        ]
+      },
+      {
+        "title": "Fashion expertise remains a competitive asset",
+        "url": "https://www.vogue.com/article/how-2026-became-a-turning-point-for-fashion-tech",
+        "source": "vogue.com",
+        "published": "2026-12-22T10:30:00+00:00",
+        "summary": "Vogue Business describes retailers competing to build AI shopping relationships without losing their direct connection to customers. The specialist shopping service Daydream recruited stylists to help its agents understand fashion context, while established brands have introduced their own assistants. The signal is that taste, fit and customer understanding can shape new offerings rather than becoming disposable when images and recommendations become easier to generate.",
+        "imageUrl": "https://assets.vogue.com/photos/6b293f8e43efbf26d79f716b/16:9/w_1280,c_limit/-social-link%20-%202026-12-21T150218.424.jpg",
+        "stages": [
+          "Reclaim Value",
+          "Discover Purpose"
+        ],
+        "keyPoints": [
+          "Daydream’s use of human stylists puts category-specific experience into its technology.",
+          "Retailers including Ralph Lauren and J.Crew are developing AI interfaces of their own.",
+          "Automated shopping does not automatically replace the social and subjective aspects of fashion."
+        ]
+      },
+      {
+        "title": "Korean music rules recognize human creative input",
+        "url": "https://www.koreajoongangdaily.com/entertainment/after-ai-singers-charttopping-hit-korea-rewrites-royalty-rules/13036339",
+        "source": "koreajoongangdaily.com",
+        "published": "2026-12-22T22:00:00+00:00",
+        "summary": "South Korea’s music rights association voted to accept eligible AI-assisted songs for registration starting January 4, while excluding works produced wholly by AI. Creators will need to explain their role and disclose AI use, with technical and expert review available. For musicians, creative choices and evidence of authorship are becoming part of protecting the economic value of their work.",
+        "imageUrl": "https://image.koreajoongangdaily.com/13036352.jpg?imageId=13036352&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "stages": [
+          "Reclaim Value",
+          "Relaunch Yourself"
+        ],
+        "keyPoints": [
+          "The Korea Music Copyright Association recognizes substantial human contributions to lyrics, composition and arrangement.",
+          "The new rules distinguish assisted creation from entirely AI-generated tracks.",
+          "Registration will require disclosure and may be subject to review."
+        ]
+      }
+    ],
+    "sourceStatus": "generated"
+  },
   "2026-12-27-human-agency-needs-deliberate-practice": {
     "slug": "2026-12-27-human-agency-needs-deliberate-practice",
     "date": "2026-12-27",
