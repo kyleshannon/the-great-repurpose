@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-29-human-value-is-not-a-shortcut",
+  "date": "2026-12-29",
+  "title": "Human Value Is Not a Shortcut",
+  "pattern": "IBM wants more industry expertise, an artist is selling handmade work to AI companies, and gamers are scrutinizing the care behind what they play. Meanwhile, nurses are fighting over the terms of AI adoption and employee-development researchers warn against reducing growth to numerical scores. The challenge is to put human judgment, craft and agency at the center of the work AI makes possible.",
+  "stages": [
+    "Reclaim Value",
+    "Become AI Ready",
+    "Discover Purpose",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/11/casey-rickey.png?resize=1200,600",
+  "stories": [
+    {
+      "title": "IBM Seeks Industry Expertise Alongside AI",
+      "url": "https://www.businessinsider.com/ibm-consulting-hires-transforming-for-ai-era-mohamad-ali-2026-12",
+      "source": "businessinsider.com",
+      "published": "2026-12-29T10:50:57.369000+00:00",
+      "summary": "IBM Consulting chief Mohamad Ali says the company is hiring people who understand clients’ industries as it takes on broader business transformation projects. He described building a new airline with travel specialists alongside technologists and said the firm has 6,000 agents in production. The opportunity is not just to learn tools but to put hard-won business knowledge to work.",
+      "imageUrl": "",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "Industry experience can complement technical implementation.",
+        "Ali says projects combining people and agents account for roughly half of IBM Consulting’s business."
+      ]
+    },
+    {
+      "title": "An Artist Finds Buyers in the AI Industry",
+      "url": "https://fortune.com/2026/12/27/gen-z-founder-casey-rickey-ai-companies-handmade-art-linkedin/",
+      "source": "fortune.com",
+      "published": "2026-12-27T10:00:00+00:00",
+      "summary": "Casey Rickey told Fortune he sells commissioned collages for $8,000–$10,000, including to unnamed AI companies that discovered him on LinkedIn. He uses AI during ideation and to visualize artwork in an office, but makes the physical pieces himself. His example suggests a way to test how an existing creative skill can become a distinctive business in an AI-rich market.",
+      "imageUrl": "https://fortune.com/img-assets/wp-content/uploads/2026/11/casey-rickey.png?resize=1200,600",
+      "stages": [
+        "Discover Purpose",
+        "Relaunch Yourself"
+      ],
+      "keyPoints": [
+        "The artist uses technology to support the business without outsourcing the craft.",
+        "His reported prices describe one entrepreneur, not a guaranteed market rate."
+      ]
+    },
+    {
+      "title": "Nurses Negotiate the Terms of AI Use",
+      "url": "https://www.cbsnews.com/sacramento/news/kaiser-permanente-nurses-union-conclusion-of-strike/",
+      "source": "cbsnews.com",
+      "published": "2026-12-23T21:43:00+00:00",
+      "summary": "After a two-day strike over AI protections, the California Nurses Association said some Kaiser Permanente nurses were prevented from returning to work until December 24; Kaiser disputed that interpretation and described a staged return required by temporary staffing arrangements. The underlying negotiations concern how to protect data, define liability and preserve clinical judgment, showing why workers need a voice in the terms of automation.",
+      "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/02/9a739035-9451-4e7b-962f-a8a0d6363e2c/thumbnail/1200x630/4e811f79330b0e69209a5f0838d95ea9/gettyimages-106345480.jpg",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "The dispute is about contractual protections as well as technology.",
+        "The parties disagree over the return-to-work process; the claims should not be treated as settled facts."
+      ]
+    },
+    {
+      "title": "Learning Measurement Needs More Than a Score",
+      "url": "https://www.digitaljournal.com/article/how-ai-helps-to-measure-employee-development/",
+      "source": "digitaljournal.com",
+      "published": "2026-12-28T19:49:52+00:00",
+      "summary": "Digital Journal examines AI tools that can recommend training and connect learning with workplace performance data. The article notes that apparent improvement may reflect factors other than training and advocates combining measurements with direct observation and feedback. Readiness means showing what people can do in context, not just tracking course completion.",
+      "imageUrl": "https://www.digitaljournal.com/wp-content/uploads/2026/12/20260919_150110-EDIT-1.jpg",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Baseline comparisons can make training evaluation more meaningful.",
+        "Human judgment and safeguards matter when assessing qualities such as empathy and collaboration."
+      ]
+    },
+    {
+      "title": "Game Players Notice When Craft Goes Missing",
+      "url": "https://www.invenglobal.com/articles/30476/lazy-and-soulless-northeastern-study-finds-steam-players-recommend-generative-ai-games-less",
+      "source": "invenglobal.com",
+      "published": "2026-12-24T17:33:36+00:00",
+      "summary": "A Northeastern University study reported by Inven Global examined over 508,000 English-language Steam reviews. Games disclosing generative AI had a 68.4% recommendation rate compared with 86.3% for games tagged as procedurally generated; the researchers did not treat those groups as equivalent. Reviewers’ concerns about care and quality suggest creators should use AI to improve the experience, not merely to make production cheaper.",
+      "imageUrl": "https://static.invenglobal.com/upload/image/2026/12/24/i1798133613505882.png",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "The review analysis is observational, not proof that AI caused the lower ratings.",
+        "Some reviews welcomed AI when it served the experience rather than substituting for visible creative effort."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
