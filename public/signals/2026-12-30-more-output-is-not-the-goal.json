@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-30-more-output-is-not-the-goal",
+  "date": "2026-12-30",
+  "title": "More Output Is Not the Goal",
+  "pattern": "Zoho’s founder imagines AI enabling more experimentation rather than merely more output; a survey finds employers assigning agents work while retaining human oversight. A framework for AI teammates, Hollywood’s evolving creative agreements and MIT president emeritus Rafael Reif’s call for experiential education point to the same question: how do we design work that develops people’s judgment instead of automating away the experiences that build it?",
+  "stages": [
+    "Reclaim Value",
+    "Become AI Ready",
+    "Unhook Identity",
+    "Discover Purpose"
+  ],
+  "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/pexels-sanketgraphy-16380906.jpg",
+  "stories": [
+    {
+      "title": "More Code Can Serve Better Craft",
+      "url": "https://www.moneycontrol.com/news/trends/better-overall-quality-of-work-sridhar-vembu-believes-ai-could-improve-work-quality-rather-than-replace-jobs-14113432.html",
+      "source": "moneycontrol.com",
+      "published": "2026-12-29T19:10:00+00:00",
+      "summary": "Zoho founder Sridhar Vembu argues that plentiful AI-generated code could let developers test more alternatives rather than simply ship more features. He gives the example of generating additional security tests and prototypes that never reach customers but improve the product that does. His claim about jobs is a hypothesis: the human opportunity is to use abundant production capacity to increase quality.",
+      "imageUrl": "https://images.moneycontrol.com/static-mcnews/2025/10/20251013125921_Sridhar-Vembu.jpg",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "Vembu distinguishes useful experimentation from code that is eventually deployed.",
+        "His argument does not establish that employment will increase."
+      ]
+    },
+    {
+      "title": "Digital Teammates Still Need Human Direction",
+      "url": "https://www.zmescience.com/future/companies-are-already-treating-ai-agents-like-employees-and-hiring-fewer-humans-even-when-they-dont-trust-ai/",
+      "source": "zmescience.com",
+      "published": "2026-12-28T17:37:03+00:00",
+      "summary": "A TECHnalysis Research survey of 1,006 technology decision-makers found that 42% expected to reduce human staffing because of AI agents within two years, while only 7% reported allowing agents to operate entirely without supervision. These are reported plans and practices, not measured future layoffs. Organizations need to develop the people who define, supervise and evaluate this new work.",
+      "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/pexels-sanketgraphy-16380906.jpg",
+      "stages": [
+        "Unhook Identity",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "One in five respondents said their organization had slowed or avoided hiring because of agents.",
+        "The surveyed enterprises were medium and large US businesses; the figures are not estimates for all employers."
+      ]
+    },
+    {
+      "title": "Teamwork Changes as AI Gains Autonomy",
+      "url": "https://bioengineer.org/a-framework-maps-ais-evolving-roles-inside-work-teams/",
+      "source": "bioengineer.org",
+      "published": "2026-12-29T18:11:26+00:00",
+      "summary": "Researchers Julia Eisenberg and Theresa Lant propose four overlapping levels of AI capability, from rule-based automation through more independent systems, and explore effects on coordination and trust. Their conceptual framework asks managers to clarify roles and consider how teams absorb new knowledge. It offers questions to investigate, not experimental proof that more autonomous AI makes a team perform better.",
+      "imageUrl": "https://bioengineer.org/wp-content/uploads/2026/12/stackrss-featured-730739-10e734f5-d32d-41c1-9b7c-b12157c7df4a.png",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Training should reflect the role a system plays, not just the features it offers.",
+        "The framework is a conceptual synthesis, not a measured intervention."
+      ]
+    },
+    {
+      "title": "Filmmakers Explore Creative Control and Consent",
+      "url": "https://www.dailysabah.com/arts/cinema/hollywood-shifts-from-ai-fears-to-cautious-acceptance",
+      "source": "dailysabah.com",
+      "published": "2026-12-28T06:28:17+00:00",
+      "summary": "In AFP interviews, filmmakers and industry observers describe a shift toward experimenting with AI while negotiating protections for creative workers. A December miniseries used digital likenesses of Clark Gable and Bettie Page with their estates’ permission; USC’s Ken Williams calls for wider participation in determining how hybrid production should work. Consent and shared creative direction are central to the new models.",
+      "imageUrl": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/28/thumbs/1200x675/476866.jpg",
+      "stages": [
+        "Reclaim Value",
+        "Discover Purpose"
+      ],
+      "keyPoints": [
+        "The examples are specific productions, not evidence of industry-wide acceptance.",
+        "The transition involves performers and production teams, not only directors or technology vendors."
+      ]
+    },
+    {
+      "title": "Education Must Develop Judgment Through Experience",
+      "url": "https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/",
+      "source": "time.com",
+      "published": "2026-12-29T18:51:55.153000+00:00",
+      "summary": "Writing in TIME, MIT president emeritus L. Rafael Reif argues that universities need to teach more than readily automated technical procedures. He advocates practical projects, feedback, and collaboration so students learn how to frame problems, recognize flawed answers and engage with people. The point is not to abandon foundational knowledge; it is to keep building expertise when machines can produce the routine output.",
+      "imageUrl": "https://static.time.com/v3/assets/bltea6093859af6183b/blt9ec1fa97fcd83b35/6b3400d5cae7647436016e07/MIT-Campus.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
+      "stages": [
+        "Become AI Ready",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Reif argues that hands-on work is a means of building professional intuition.",
+        "His essay is a proposed direction for curriculum design, not a tested education intervention."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
