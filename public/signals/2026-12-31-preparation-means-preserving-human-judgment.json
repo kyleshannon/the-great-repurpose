@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-31-preparation-means-preserving-human-judgment",
+  "date": "2026-12-31",
+  "title": "Preparation Means Preserving Human Judgment",
+  "pattern": "Year-end tech layoff counts and Microsoft AI chief Mustafa Suleyman’s 2027 forecast invite workers to confront change without reducing their worth to a list of automatable tasks. Berkeley Haas’s research warns that routine work can cultivate expert judgment, while the University of Virginia’s evolving assessments and Saudi Arabia’s sector-specific training programs offer two ways to prepare for AI without losing the ability to think and act independently. The challenge for 2027 is not simply to use the tools, but to decide which human capabilities we intend to deepen.",
+  "stages": [
+    "Become AI Ready",
+    "Unhook Identity",
+    "Reclaim Value",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://newsroom.haas.berkeley.edu/wp-content/uploads/2026/11/Coming-of-Age-2200x1570-1.jpg",
+  "stories": [
+    {
+      "title": "Layoff Numbers Reveal More Than Automation",
+      "url": "https://www.cnbctv18.com/technology/2-27-lakh-tech-jobs-lost-in-2026-oracle-amazon-meta-among-biggest-companies-to-cut-staff-20062169.htm",
+      "source": "cnbctv18.com",
+      "published": "2026-12-30T14:26:20+00:00",
+      "summary": "CNBC TV18 reports that TrueUp counted 227,400 affected technology workers across 807 layoff events by December 29, while another tracker reported 165,118. AI is increasingly cited in the sector, but cost pressure, weak demand and corporate restructuring also drive cuts; a disappearing job title does not establish that a person has lost their value.",
+      "imageUrl": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-6ebefde3bbea8b40288d425091c219af.jpg?im=FitAndFill,width=1200,height=675",
+      "stages": [
+        "Unhook Identity",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "The two trackers report different totals, so these are estimates rather than a single definitive count.",
+        "Separate the causes of a role change from the skills, experience and relationships a worker can carry forward."
+      ]
+    },
+    {
+      "title": "A Technology Forecast Is Not a Career Verdict",
+      "url": "https://www.businessworld.in/article/ai-could-take-over-most-white-collar-tasks-by-august-2027-says-microsoft-ai-chief-640648",
+      "source": "businessworld.in",
+      "published": "2026-12-29T21:50:00+00:00",
+      "summary": "Microsoft AI chief Mustafa Suleyman expects AI to become capable of performing most computer-based professional tasks by August 2027, while anticipating that employment losses could unfold over five or more years. That is his forecast, not a measured outcome or an individual deadline; the useful exercise is identifying which parts of your work could change and what you want to build next.",
+      "imageUrl": "https://static.businessworld.in/1700116346_Yv6X4c_The_Impact_Of_Artificial_Intelligence_On_The_Events_Industry_1_.png",
+      "stages": [
+        "Unhook Identity",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "Suleyman distinguishes tasks becoming automatable from whole jobs disappearing immediately.",
+        "Treat forecasts as scenarios to prepare for, not as certainty about your future."
+      ]
+    },
+    {
+      "title": "Expertise Grows Through Work We Might Automate",
+      "url": "https://newsroom.haas.berkeley.edu/what-we-learned-about-ai-in-2026-a-roundup-of-haas-research-insights/",
+      "source": "newsroom.haas.berkeley.edu",
+      "published": "2026-12-29T23:02:25+00:00",
+      "summary": "Berkeley Haas summarized its 2026 research, including an 18-month study of radiation oncologists that found seemingly peripheral tasks helped clinicians build a deeper understanding of individual cases. Researchers also found that AI confidence was higher than its answer accuracy in tests, underscoring the value of developing the expertise needed to assess the output.",
+      "imageUrl": "https://newsroom.haas.berkeley.edu/wp-content/uploads/2026/11/Coming-of-Age-2200x1570-1.jpg",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "The case-observation research suggests removing routine tasks can also remove opportunities to learn.",
+        "Protect the experiences that cultivate independent judgment when redesigning work."
+      ]
+    },
+    {
+      "title": "A University Redesigns Access and Assessment",
+      "url": "https://www.cavalierdaily.com/article/2026/12/uva-to-offer-new-ai-tools-in-spring-semester-students-and-faculty-share-their-approval",
+      "source": "cavalierdaily.com",
+      "published": "2026-12-26T12:00:00+00:00",
+      "summary": "The University of Virginia plans expanded access to ChatGPT Edu and other AI tools beginning January 5, in part to reduce differences between students who could afford subscriptions and those who could not. Faculty describe shifting some assessments toward AI-assisted projects followed by questioning that reveals whether students understand what they built.",
+      "imageUrl": "https://snworksceo.imgix.net/cav/f5ebd25d-5752-4bb9-a61b-e02f80ba9fcd.sized-1000x1000.png?w=800&h=600",
+      "stages": [
+        "Become AI Ready",
+        "Relaunch Yourself"
+      ],
+      "keyPoints": [
+        "Students and instructors gain access alongside workshops and courses on responsible use.",
+        "The assessment shifts from merely producing a polished artifact to explaining and defending the decisions behind it."
+      ]
+    },
+    {
+      "title": "Public-Sector Workers Get Role-Specific AI Training",
+      "url": "https://www.spa.gov.sa/en/N2767065",
+      "source": "spa.gov.sa",
+      "published": "2026-12-29T12:00:00+00:00",
+      "summary": "Saudi Arabia’s data and AI authority has begun the training phase of its SAMAI 2 initiative with 11 ministries. The remote, self-paced programs include sector-specific applications, automation, limitations and responsible use; the announcement describes training opportunities, not yet measured workforce outcomes.",
+      "imageUrl": "https://portalcdn.spa.gov.sa/backend/original/202612/M11564840.png",
+      "stages": [
+        "Become AI Ready",
+        "Relaunch Yourself"
+      ],
+      "keyPoints": [
+        "Employees can choose learning material aligned with their responsibilities and earn a certificate after completing requirements.",
+        "The next measure of success is whether people can use the tools well in their actual work, not just finish a course."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
