@@ -1,0 +1,97 @@
+{
+  "slug": "2027-01-01-choosing-what-remains-ours-to-do",
+  "date": "2027-01-01",
+  "title": "Choosing What Remains Ours to Do",
+  "pattern": "On the first day of 2027, creators are considering which work to automate, West Virginia students are choosing careers around their interests, and mathematicians are reconsidering what achievement means as AI accelerates discovery. A new UMass tutoring project aims to make AI strengthen learners rather than bypass learning, while workplace laws in California and Colorado address the right to understand or challenge certain technology-mediated decisions. Across these very different stories, progress depends on who gets to make choices about what matters, what to learn and what to delegate.",
+  "stages": [
+    "Discover Purpose",
+    "Reclaim Value",
+    "Become AI Ready",
+    "Unhook Identity",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://westvirginiawatch.com/wp-content/uploads/2026/12/Welding.jpg",
+  "stories": [
+    {
+      "title": "Creators Decide Where Automation Belongs",
+      "url": "https://wersm.com/creators-drawing-line-around-ai-2027/",
+      "source": "wersm.com",
+      "published": "2026-12-31T01:34:36+00:00",
+      "summary": "Interviews with creator-marketing executives, summarized by WeRSM, point to a division between AI for captions, translations and rough edits and the distinctive voice audiences expect from creators. The outlook is not a measured consumer trend; it suggests an intentional question for creative professionals: which tasks free your time, and which choices express your identity?",
+      "imageUrl": "https://wersm.com/wp-content/uploads/2026/12/Beyond-Automation-and-AI-Trends-for-2026-Lead-Image-1024x683-1.png",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "Production support and synthetic performances are distinct choices.",
+        "Define which creative decisions and permissions remain yours before adopting a tool."
+      ]
+    },
+    {
+      "title": "Career Choices Begin With What You Value",
+      "url": "https://westvirginiawatch.com/2027/01/01/will-west-virginians-benefit-from-the-ai-boom/",
+      "source": "westvirginiawatch.com",
+      "published": "2027-01-01T11:00:38+00:00",
+      "summary": "West Virginia University student journalists profile high-school students learning welding, including a teenager interested in restoring steam locomotives. Their instructor explains that automated welding still needs trained operators. A local advisory firm also describes using AI to expand a two-person business, illustrating two different ways that skills and personal interests can shape a future career.",
+      "imageUrl": "https://westvirginiawatch.com/wp-content/uploads/2026/12/Welding.jpg",
+      "stages": [
+        "Discover Purpose",
+        "Relaunch Yourself"
+      ],
+      "keyPoints": [
+        "A student links a practical trade to a longstanding personal passion.",
+        "AI may augment hands-on work as well as expand the capabilities of small knowledge businesses."
+      ]
+    },
+    {
+      "title": "Mathematicians Face a Changing Definition of Achievement",
+      "url": "https://www.thinkchina.sg/technology/ai-leaves-mathematicians-wondering-whats-left-them",
+      "source": "thinkchina.sg",
+      "published": "2026-12-31T12:00:00+00:00",
+      "summary": "Caixin reporting published by ThinkChina follows mathematicians reconsidering career direction as AI-generated research claims accelerate. A Zhejiang University doctoral student has begun exploring other research areas; Peking University professor Yuan Xinyi warns that review and research evaluation could struggle to keep pace. Proposed proofs still require scrutiny, and human understanding remains distinct from automated verification.",
+      "imageUrl": "https://cassette.sphdigital.com.sg/image/thinkchina/fded1f694aedee5cc25d3354f08a2a5d045d741eac4d9821cd37c2eae3de0b3e",
+      "stages": [
+        "Unhook Identity",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Faster discovery raises questions about training, review capacity and career incentives.",
+        "A breakthrough in a field is not necessarily a verdict on the value of its practitioners."
+      ]
+    },
+    {
+      "title": "Teaching AI to Develop Human Capability",
+      "url": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass/",
+      "source": "bostonglobe.com",
+      "published": "2026-12-31T11:00:01+00:00",
+      "summary": "A University of Massachusetts Amherst team is developing an open-source math tutor with a $4 million grant. Rather than optimizing solely for answers, the researchers want to use student learning data and simulated learners to improve teaching and assess engagement. The research is planned, not a demonstrated outcome; the aim is to strengthen learners rather than merely finish their assignments.",
+      "imageUrl": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/LLN2UPTYMJEGPJDMHKZ4WUCS5M.jpg?auth=22d1e5ab88459a673c75237b678690bdaf9cdf3b3319a9a11518b26830053e6f&width=1440",
+      "stages": [
+        "Become AI Ready",
+        "Discover Purpose"
+      ],
+      "keyPoints": [
+        "The project is designed around learning outcomes and will require real-world evaluation.",
+        "The value of an educational tool is what learners can understand and do, including without it."
+      ]
+    },
+    {
+      "title": "Workers Gain New Tools for Contesting Automation",
+      "url": "https://news.bloomberglaw.com/business-and-practice/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check",
+      "source": "news.bloomberglaw.com",
+      "published": "2026-12-28T10:45:01+00:00",
+      "summary": "Bloomberg Law examines state employment AI changes taking effect in 2027. California’s new rules include limits on emotional surveillance and more disclosure for qualifying AI-related mass layoffs; Colorado’s law addresses adverse automated decisions and meaningful human review, although pending litigation could affect enforcement. These examples make worker agency a question of actual rights and procedures, not simply workplace culture.",
+      "imageUrl": "https://news-api.bloomberglaw.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F24%2F58%2F337a9f29436dbe411365907e65f2%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F632868706&width=1200&height=630&fit=cover&removeAnimation=true",
+      "stages": [
+        "Reclaim Value",
+        "Unhook Identity"
+      ],
+      "keyPoints": [
+        "California’s separate human-review rules for disciplinary and termination decisions are scheduled for July 1.",
+        "Transparency and human review give people ways to question machine-assisted decisions."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
