@@ -1,0 +1,97 @@
+{
+  "slug": "2027-01-02-automation-has-a-human-supply-chain",
+  "date": "2027-01-02",
+  "title": "Automation Has a Human Supply Chain",
+  "pattern": "A new worker-interview study offers a picture of AI as a collaborator rather than a wholesale replacement for jobs. A reporter who auditioned to train robots, Indian filmmakers drawing boundaries around craft, European creators seeking better licensing terms, and banking regulators learning to validate AI-assisted supervision each reveal a different kind of human contribution that technology depends on. The transition is not simply about what machines can do; it is also about recognizing, valuing, and exercising the human work that makes their use possible.",
+  "stages": [
+    "Reclaim Value",
+    "Become AI Ready",
+    "Discover Purpose",
+    "Unhook Identity",
+    "Relaunch Yourself"
+  ],
+  "imageUrl": "https://hermes.media.static.aol.com/media/2026/12/30/55a134e1-c7da-3ecc-b331-2b03d7b763f8/4d3aedab-120f-4204-8b5e-474b59f4494e.jpg",
+  "stories": [
+    {
+      "title": "Measure the Work, Not Just the Technology",
+      "url": "https://arxiv.org/abs/2612.42986",
+      "source": "arxiv.org",
+      "published": "2026-12-26T18:56:06+00:00",
+      "summary": "A December working paper by Dita Eckardt and Friedrich Geiecke uses interviews with 769 U.S. workers to examine what they actually do with AI. Its estimates suggest AI augments far more tasks than it fully automates; understanding which responsibilities still require people is a better starting point for redesigning work than treating entire occupations as interchangeable.",
+      "imageUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "51% reported using AI for at least one key task; just 3.5% of AI users reported an entirely automated key task.",
+        "Workers describe limits involving physical activity, interpersonal contact, access and organizational rules; the study is self-reported, not a forecast."
+      ]
+    },
+    {
+      "title": "Human Work Trains the Machines",
+      "url": "https://www.aol.co.uk/articles/gigs-ai-hellish-job-hunt-120020000.html",
+      "source": "aol.co.uk",
+      "published": "2026-12-30T12:52:00+00:00",
+      "summary": "Guardian reporter Kari Paul, writing about her San Francisco job search, describes an audition as a human demonstrator for robot training. New labor opportunities emerge around AI, but irregular and demanding shifts can still make them a poor fit for the lives workers want.",
+      "imageUrl": "https://hermes.media.static.aol.com/media/2026/12/30/55a134e1-c7da-3ecc-b331-2b03d7b763f8/4d3aedab-120f-4204-8b5e-474b59f4494e.jpg",
+      "stages": [
+        "Unhook Identity",
+        "Discover Purpose"
+      ],
+      "keyPoints": [
+        "Robot developers need demonstrations of physical tasks, creating work for people who can supply those examples.",
+        "Being able to earn money doing something is different from finding work that supports the life you want."
+      ]
+    },
+    {
+      "title": "Filmmakers Distinguish Craft From Chores",
+      "url": "https://www.rediff.com/news/report/ai-in-indian-cinema-balancing-technology-and-creativity-for-2027/20270101.htm",
+      "source": "rediff.com",
+      "published": "2027-01-01T08:05:00+00:00",
+      "summary": "In a PTI story on Indian cinema, writer Sneha Desai describes using AI to assist historical research while keeping authorship her own, and casting director Shruti Mahajan sees value in administrative help without surrendering intuitive casting decisions. The examples invite creative professionals to name the judgments they want to retain instead of adopting or rejecting every AI tool at once.",
+      "imageUrl": "https://im.rediff.com/1200-630/money/2017/may/15it.jpg",
+      "stages": [
+        "Discover Purpose",
+        "Reclaim Value"
+      ],
+      "keyPoints": [
+        "Desai uses AI to organize research and investigate historical context, but reserves authorship for herself.",
+        "Mahajan wants more time for conversations and talent discovery while keeping casting choices with people."
+      ]
+    },
+    {
+      "title": "Creators Seek Leverage Over Their Contributions",
+      "url": "https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators",
+      "source": "thenextweb.com",
+      "published": "2027-01-02T10:57:12+00:00",
+      "summary": "The Next Web reports that the European Commission intends to review copyright law in spring 2027, after 13 EU countries raised concerns about creators’ bargaining position in AI training. Rights groups emphasize permission and transparency alongside compensation. The matter is a proposed review, not an enacted payment requirement.",
+      "imageUrl": "https://media.thenextweb.com/2026/12/berlaymont-european-commission-eu-flags-brussels.jpg",
+      "stages": [
+        "Reclaim Value",
+        "Become AI Ready"
+      ],
+      "keyPoints": [
+        "The plan seeks clearer licensing arrangements and information about how creative work is used.",
+        "Compensation and consent are separate questions; any legislation still needs agreement and no rate has been established."
+      ]
+    },
+    {
+      "title": "Regulators Learn To Work With AI",
+      "url": "https://www.livemint.com/industry/banking/rbi-using-ai-tools-for-compliance-data-tracking-new-use-cases-being-explored-11798463872788.html",
+      "source": "livemint.com",
+      "published": "2026-12-28T14:59:26+00:00",
+      "summary": "Mint reports that India’s central bank is employing machine learning to improve supervisory reporting, identify anomalies and focus its reviews. Its 2026 banking report also highlights the need for confidentiality, validation, auditability and human oversight as banks and regulators increasingly use these technologies. This is a reminder that professional judgment must evolve with the work, not vanish when data collection becomes easier.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/PTI12-04-2026-000109A-0_1796826035760_wmu7_1796826053800_Ldmf_b0fa83bb-d620-4f2a-a367-7cc44ffe45f6_iROH_1798469842884_Mt6o_58945503-719a-4751-955c-b7196e4e2c10_H7xo.jpg",
+      "stages": [
+        "Become AI Ready",
+        "Relaunch Yourself"
+      ],
+      "keyPoints": [
+        "The regulator is supplementing periodic reviews with analytics to find issues requiring further attention.",
+        "Regulatory professionals still need to assess evidence, account for limitations and decide how to respond."
+      ]
+    }
+  ],
+  "sourceStatus": "generated"
+}
